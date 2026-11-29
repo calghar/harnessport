@@ -22,6 +22,7 @@ const FIXTURE_DIRS: Record<string, string> = {
   cursor: "cursor-project",
   copilot: "copilot-project",
   codex: "codex-project",
+  antigravity: "antigravity-project",
 };
 
 function tmpDir(): string {

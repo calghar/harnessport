@@ -39,16 +39,16 @@ Generated from each converter's own declaration, and a test asserts every cell. 
 
 <!-- BEGIN:matrix -->
 
-| Feature     | Claude Code | OpenCode | Cursor | Copilot | Codex CLI  |
-|-------------|:-----------:|:--------:|:------:|:-------:|:----------:|
-| Rules       | yes         | yes      | yes    | yes     | yes        |
-| Agents      | yes         | yes      | yes    | yes     | user-level |
-| Skills      | yes         | yes      | yes    | yes     | yes        |
-| Commands    | yes         | yes      | yes    | yes     | -          |
-| MCP Servers | yes         | yes      | yes    | yes     | user-level |
-| Permissions | yes         | yes      | yes    | -       | -          |
-| Hooks       | yes         | -        | yes    | yes     | yes        |
-| Formatters  | yes         | yes      | yes    | -       | -          |
+| Feature     | Claude Code | OpenCode | Cursor | Copilot | Codex CLI  | Antigravity CLI |
+|-------------|:-----------:|:--------:|:------:|:-------:|:----------:|:---------------:|
+| Rules       | yes         | yes      | yes    | yes     | yes        | yes             |
+| Agents      | yes         | yes      | yes    | yes     | user-level | yes             |
+| Skills      | yes         | yes      | yes    | yes     | yes        | yes             |
+| Commands    | yes         | yes      | yes    | yes     | -          | yes             |
+| MCP Servers | yes         | yes      | yes    | yes     | user-level | yes             |
+| Permissions | yes         | yes      | yes    | -       | -          | yes             |
+| Hooks       | yes         | -        | yes    | yes     | yes        | yes             |
+| Formatters  | yes         | yes      | yes    | -       | -          | yes             |
 
 - **yes** — imported and exported
 - **user-level** — the harness stores this outside your repository, in a file harnessport does not read or write
@@ -123,11 +123,34 @@ The `Read` guardrail works in three parts:
 
 A hook command runs twice when `.claude/settings.json` also holds it and Cursor's Third-Party Imports is on. In the IDE, turning that setting off stops the second run. The Cursor CLI has no opt-out, so there the command always runs twice.
 
+### Antigravity hooks
+
+Antigravity runs hooks through Node wrappers registered in `.agents/hooks.json`:
+
+| Claude Code hook | Antigravity event | Status | Notes |
+|------------------|-------------------|--------|-------|
+| `PreToolUse` | `PreToolUse` | `exact` | `lossy` when the matcher maps to two tool names |
+| `PostToolUse` | `PostToolUse` | `lossy` | The payload has no tool output and the hook cannot inject context |
+| `PostToolUseFailure` | `PostToolUse` | `lossy` | The failure arrives as the `error` string only |
+| `Stop` | `Stop` | `lossy` | Also fires when the agent is not idle |
+| `SessionStart` | `SessionStart` | `lossy` | Fires once per conversation, with no `source` field |
+| `SubagentStart` | `PreToolUse`, tool `invoke_subagent` | `lossy` | Runs before the spawn only |
+| `UserPromptSubmit` | `PreInvocation` | `lossy` | Runs per model call, and the wrapper acts on the first only |
+| `SubagentStop`, `SessionEnd`, `PreCompact`, `Notification` | None | `dropped` | Antigravity has no such event |
+| `PermissionRequest` | None | `blocked` | Antigravity has no such event, and this hook is a guardrail |
+
+- Wrappers live in `.agents/hooks/` and need `node` on `PATH`.
+- Antigravity has no repo-level permission file. A generated `PreToolUse` guard wrapper, `.agents/hooks/harnessport-permissions.mjs`, enforces permissions. It evaluates `deny` rules first, then `ask`, then `allow`.
+- `ask` is denied in headless mode.
+- Formatters run as a `PostToolUse` hook.
+- Hooks do not fire under every `agy` authentication mode (CLI issue #893), and a guard that does not fire enforces nothing.
+- A hand-written native `agy` hook imports as `dropped`. Only wrappers harnessport generated import back.
+
 ### Verify the report
 
 `verify` converts into a temporary directory, reads the result back, and splits loss into what the conversion admitted and what it did not. It never writes into the directory you give it.
 
-Most conversions lose something. `verify` exits `2` only when something disappears that the report called `exact`, which means the report is wrong. The test suite runs the same comparison over all 20 conversion paths.
+Most conversions lose something. `verify` exits `2` only when something disappears that the report called `exact`, which means the report is wrong. The test suite runs the same comparison over all 30 conversion paths.
 
 ### Keep harness configs in step
 
@@ -149,15 +172,17 @@ Harnessport imports the source tool's config files into a canonical intermediate
 
 ### File locations by tool
 
-| Feature  | Claude Code | OpenCode | Cursor | Copilot | Codex CLI |
-|----------|-------------|----------|--------|---------|-----------|
-| Rules | `CLAUDE.md`, `.claude/CLAUDE.md`, `CLAUDE.local.md` | `AGENTS.md` | `.cursor/rules/*.mdc` | `.github/copilot-instructions.md`, `.github/instructions/*.instructions.md` | `AGENTS.md` |
-| File-scoped rules | `.claude/rules/*.md` (`paths:`) | - | `.cursor/rules/*.mdc` (`globs:`) | `.github/instructions/*.instructions.md` (`applyTo:`) | - |
-| Agents | `.claude/agents/*.md` | `.opencode/agents/*.md` | `.cursor/agents/*.md` | `.github/agents/*.agent.md` | `~/.codex/config.toml` |
-| Skills | `.claude/skills/*/SKILL.md` | `.opencode/skills/*/SKILL.md` | `.cursor/skills/*/SKILL.md` | `.github/skills/*/SKILL.md` | `.codex/skills/*/SKILL.md` |
-| Commands | `.claude/commands/*.md` | `.opencode/commands/*.md` | `.cursor/commands/*.md` | `.github/prompts/*.prompt.md` | - |
-| MCP | `.mcp.json` | `opencode.json` | `.cursor/mcp.json` | `.github/mcp.json` | `~/.codex/config.toml` |
-| Hooks | `.claude/settings.json` | - | `.cursor/hooks.json` (Node wrappers) | `.github/hooks/*.json` (`version: 1`) | `.codex/hooks.json` |
+| Feature  | Claude Code | OpenCode | Cursor | Copilot | Codex CLI | Antigravity CLI |
+|----------|-------------|----------|--------|---------|-----------|-----------------|
+| Rules | `CLAUDE.md`, `.claude/CLAUDE.md`, `CLAUDE.local.md` | `AGENTS.md` | `.cursor/rules/*.mdc` | `.github/copilot-instructions.md`, `.github/instructions/*.instructions.md` | `AGENTS.md` | `AGENTS.md` (always-on; also reads `GEMINI.md`) |
+| File-scoped rules | `.claude/rules/*.md` (`paths:`) | - | `.cursor/rules/*.mdc` (`globs:`) | `.github/instructions/*.instructions.md` (`applyTo:`) | - | `.agents/rules/*.md` (`trigger: glob`, `globs:`) |
+| Agents | `.claude/agents/*.md` | `.opencode/agents/*.md` | `.cursor/agents/*.md` | `.github/agents/*.agent.md` | `~/.codex/config.toml` | `.agents/agents/*.md` |
+| Skills | `.claude/skills/*/SKILL.md` | `.opencode/skills/*/SKILL.md` | `.cursor/skills/*/SKILL.md` | `.github/skills/*/SKILL.md` | `.codex/skills/*/SKILL.md` | `.agents/skills/*/SKILL.md` |
+| Commands | `.claude/commands/*.md` | `.opencode/commands/*.md` | `.cursor/commands/*.md` | `.github/prompts/*.prompt.md` | - | `.agents/skills/*/SKILL.md` (exported as skills; imports `.agents/workflows/*.md`) |
+| MCP | `.mcp.json` | `opencode.json` | `.cursor/mcp.json` | `.github/mcp.json` | `~/.codex/config.toml` | `.agents/mcp_config.json` |
+| Hooks | `.claude/settings.json` | - | `.cursor/hooks.json` (Node wrappers) | `.github/hooks/*.json` (`version: 1`) | `.codex/hooks.json` | `.agents/hooks.json` (Node wrappers in `.agents/hooks/`) |
+
+One converter serves the Antigravity CLI, App and IDE, which share the `.agents/` layout. Export writes `AGENTS.md` and never `GEMINI.md`.
 
 ### Architecture
 
@@ -168,7 +193,7 @@ Harnessport imports the source tool's config files into a canonical intermediate
 | `src/compare.ts` | Semantic diff behind `verify` and `check` |
 | `src/matrix.ts` | Converter registry + support matrix rendering |
 | `src/index.ts` | CLI entry (Commander.js) |
-| `src/converters/` | `types.ts` (converter interface: capabilities, detect, import, export) and one file per harness: `claude`, `opencode`, `cursor`, `copilot`, `codex` |
+| `src/converters/` | `types.ts` (converter interface: capabilities, detect, import, export) and one file per harness: `claude`, `opencode`, `cursor`, `copilot`, `codex`, `antigravity` |
 | `scripts/sync-readme.ts` | Regenerates the support matrix above |
 
 - Every write goes through `writeIfNotDry` in `utils.ts`, so the never-overwrite rule has one enforcement point.

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "docs": {
+      "serverUrl": "https://docs.example.com/mcp",
+      "headers": { "Authorization": "Bearer token" }
+    },
+    "files": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "."]
+    }
+  }
+}

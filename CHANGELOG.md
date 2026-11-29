@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Added the `antigravity` converter for the Antigravity CLI, App and IDE: `convert --from antigravity` and `--to antigravity` read and write rules, agents, skills, commands and MCP servers under `.agents/`
+- Added Antigravity hook export through `.agents/hooks.json` with Node wrappers in `.agents/hooks/`, plus a `PostToolUse` formatter hook
+- Added a generated `PreToolUse` guard, `.agents/hooks/harnessport-permissions.mjs`, that enforces `deny`, `ask` and `allow` permissions for Antigravity
+
 ## [0.4.3] - 2026-11-12
 
 ### Fixed

@@ -5,7 +5,7 @@ Feature: capability-declaration
 
   @requirement_every_converter_declares_what_it_converts
   Scenario: Every converter declares every feature
-    Given the five converters claude, opencode, cursor, copilot, and codex
+    Given the six converters claude, opencode, cursor, copilot, codex, and antigravity
     When reading each converter's `capabilities`
     Then each declares a value for all eight features
     And each value is one of `full`, `user-level`, or `none`

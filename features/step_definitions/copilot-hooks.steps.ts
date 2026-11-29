@@ -159,8 +159,9 @@ Then(
   },
 );
 
-Then(/^its reason contains `(\w+)`$/, function (this: CopilotWorld, text: string) {
-  assert.ok(hookItem(this).reason?.includes(text), JSON.stringify(this.items));
+// `selected` is set by the Antigravity steps, which share this phrase.
+Then(/^its reason contains `([^`]+)`$/, function (this: CopilotWorld & { selected?: FidelityItem }, text: string) {
+  assert.ok((this.selected ?? hookItem(this)).reason?.includes(text), JSON.stringify(this.items));
 });
 
 Then(

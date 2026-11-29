@@ -9,6 +9,7 @@ import { opencodeConverter } from "../src/converters/opencode.js";
 import { cursorConverter } from "../src/converters/cursor.js";
 import { copilotConverter } from "../src/converters/copilot.js";
 import { codexConverter } from "../src/converters/codex.js";
+import { antigravityConverter } from "../src/converters/antigravity.js";
 import type { Converter } from "../src/converters/types.js";
 import type { HarnessConfig, PermissionEntry } from "../src/schema.js";
 
@@ -29,6 +30,7 @@ const TARGETS: Record<string, Converter> = {
   cursor: cursorConverter,
   copilot: copilotConverter,
   codex: codexConverter,
+  antigravity: antigravityConverter,
 };
 
 function tmpDir(): string {
@@ -93,10 +95,10 @@ describe("Requirement: A deny is never emitted as allow", () => {
 // Feature: conversion-reporting
 // ---------------------------------------------------------------------------
 
-describe("Requirement: The supported targets are five harnesses", () => {
+describe("Requirement: The supported targets are six harnesses", () => {
   const CLI = path.resolve(HERE, "..", "dist", "index.js");
   const hasBuild = fs.existsSync(CLI);
-  const FIVE = ["claude", "opencode", "cursor", "copilot", "codex"];
+  const SIX = ["claude", "opencode", "cursor", "copilot", "codex", "antigravity"];
 
   function run(args: string[]) {
     const r = spawnSync("node", [CLI, ...args], { encoding: "utf-8" });
@@ -108,7 +110,7 @@ describe("Requirement: The supported targets are five harnesses", () => {
     const r = run(["convert", "--from", "claude", "--to", "windsurf", "--source", SAMPLE, "--target", out]);
     expect(r.status).toBe(1);
     expect(r.stderr).toContain("windsurf");
-    expect(r.stderr).toContain(FIVE.join(", "));
+    expect(r.stderr).toContain(SIX.join(", "));
     expect(fs.existsSync(out)).toBe(false);
   });
 

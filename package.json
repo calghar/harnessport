@@ -1,6 +1,6 @@
 {
   "name": "harnessport",
-  "version": "0.4.3",
+  "version": "0.5.0",
   "description": "Convert AI coding harness configs (rules, agents, skills, commands, MCP, hooks, permissions) between Claude Code, OpenCode, Cursor, Copilot, Codex CLI, and Antigravity CLI",
   "type": "module",
   "main": "dist/index.js",

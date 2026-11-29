@@ -24,11 +24,12 @@ const FIXTURE_DIRS: Record<string, string> = {
   cursor: "cursor-project",
   copilot: "copilot-project",
   codex: "codex-project",
+  antigravity: "antigravity-project",
 };
 
 const NAMES = ALL_CONVERTERS.map((c) => c.name);
 
-/** Every ordered pair of distinct harnesses — the 20 real conversion paths. */
+/** Every ordered pair of distinct harnesses — the 30 real conversion paths. */
 const PAIRS: Array<[string, string]> = NAMES.flatMap((from) =>
   NAMES.filter((to) => to !== from).map((to): [string, string] => [from, to]),
 );
@@ -61,7 +62,7 @@ describe("Requirement: Every ordered pair of harnesses converts end to end", () 
     for (const name of NAMES) {
       expect(CONVERTERS[name].detect(fixtureFor(name)), name).toBe(true);
     }
-    expect(PAIRS).toHaveLength(20);
+    expect(PAIRS).toHaveLength(30);
     for (const [from, to] of PAIRS) {
       const label = `${from} -> ${to}`;
       const { source, dir, result, target } = convert(CONVERTERS[from], CONVERTERS[to]);

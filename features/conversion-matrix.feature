@@ -1,7 +1,7 @@
 Feature: conversion-matrix
 
   # Requirement: Every ordered pair of harnesses converts end to end
-  # For each of the 20 ordered pairs of the five harnesses, importing that harness's fixture and exporting to the target SHALL write files to a real directory that the target converter's `detect` recognises as its own configuration.
+  # For each of the 30 ordered pairs of the six harnesses, importing that harness's fixture and exporting to the target SHALL write files to a real directory that the target converter's `detect` recognises as its own configuration.
 
   @requirement_every_ordered_pair_of_harnesses_converts_end_to_end
   Scenario Outline: The target recognises what was written
@@ -10,27 +10,37 @@ Feature: conversion-matrix
     Then `<to>`'s `detect` returns true for that directory
 
     Examples:
-      | from     | to       |
-      | claude   | opencode |
-      | claude   | cursor   |
-      | claude   | copilot  |
-      | claude   | codex    |
-      | opencode | claude   |
-      | opencode | cursor   |
-      | opencode | copilot  |
-      | opencode | codex    |
-      | cursor   | claude   |
-      | cursor   | opencode |
-      | cursor   | copilot  |
-      | cursor   | codex    |
-      | copilot  | claude   |
-      | copilot  | opencode |
-      | copilot  | cursor   |
-      | copilot  | codex    |
-      | codex    | claude   |
-      | codex    | opencode |
-      | codex    | cursor   |
-      | codex    | copilot  |
+      | from         | to           |
+      | claude       | opencode     |
+      | claude       | cursor       |
+      | claude       | copilot      |
+      | claude       | codex        |
+      | claude       | antigravity  |
+      | opencode     | claude       |
+      | opencode     | cursor       |
+      | opencode     | copilot      |
+      | opencode     | codex        |
+      | opencode     | antigravity  |
+      | cursor       | claude       |
+      | cursor       | opencode     |
+      | cursor       | copilot      |
+      | cursor       | codex        |
+      | cursor       | antigravity  |
+      | copilot      | claude       |
+      | copilot      | opencode     |
+      | copilot      | cursor       |
+      | copilot      | codex        |
+      | copilot      | antigravity  |
+      | codex        | claude       |
+      | codex        | opencode     |
+      | codex        | cursor       |
+      | codex        | copilot      |
+      | codex        | antigravity  |
+      | antigravity  | claude       |
+      | antigravity  | opencode     |
+      | antigravity  | cursor       |
+      | antigravity  | copilot      |
+      | antigravity  | codex        |
 
   @requirement_every_ordered_pair_of_harnesses_converts_end_to_end
   Scenario Outline: Each importer reads its own fixture
@@ -45,6 +55,7 @@ Feature: conversion-matrix
       | cursor   |
       | copilot  |
       | codex    |
+      | antigravity |
 
   # Requirement: Rule text and skill names survive every pair
   # Every harness converts rules and skills, so no ordered pair may lose either. Exporting to a target and re-importing SHALL yield rule content containing each source rule's text, and a skill named for each source skill.

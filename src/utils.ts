@@ -548,7 +548,7 @@ export function exportRulesToFile(
  * already granted cannot widen their posture.
  *
  * `limitation` states why this target cannot hold the entry, as a clause following the target's
- * name. It defaults to the whole-harness case — four of the six targets have no permission model
+ * name. It defaults to the whole-harness case — two of the six targets have no permission model
  * at all — but a target that has permissions and merely lacks a key for one tool must say so:
  * telling an OpenCode user it "has no project-level permission config" is false, and a fidelity
  * report that misdescribes the target undermines the one thing it exists to do.

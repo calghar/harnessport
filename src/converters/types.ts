@@ -8,7 +8,7 @@ import type {
 /**
  * Permission actions a harness can represent in its project-level config.
  *
- * Four of the six targets have no permission model at all and declare an empty set. An entry
+ * Two of the six targets (Copilot and Codex CLI) have no permission model at all and declare an empty set. An entry
  * whose action is absent here is blocked rather than downgraded — see `permissionStatus`
  * in ../utils.ts, which is the single place that rule is enforced.
  */

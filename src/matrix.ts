@@ -13,6 +13,7 @@ import { opencodeConverter } from "./converters/opencode.js";
 import { cursorConverter } from "./converters/cursor.js";
 import { copilotConverter } from "./converters/copilot.js";
 import { codexConverter } from "./converters/codex.js";
+import { antigravityConverter } from "./converters/antigravity.js";
 import type { Capability, Converter } from "./converters/types.js";
 import type { Feature } from "./schema.js";
 
@@ -23,6 +24,7 @@ export const ALL_CONVERTERS: Converter[] = [
   cursorConverter,
   copilotConverter,
   codexConverter,
+  antigravityConverter,
 ];
 
 /** Lookup by the `--from` / `--to` name. */

@@ -1,0 +1,7 @@
+{
+  "lint": {
+    "PostToolUse": [
+      { "matcher": "write_file", "hooks": [{ "type": "command", "command": "./scripts/lint.sh" }] }
+    ]
+  }
+}

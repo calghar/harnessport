@@ -30,21 +30,37 @@ export function formatterItem(fmt: Formatter): FidelityItem {
   };
 }
 
-// Reads the edited path from stdin, so the formatter needs no shell and no $FILEPATH quoting.
-// `fileField` is the stdin expression holding the path, which differs per harness.
-export const formatRunnerSource = (fileField: string): string => [
-  'import { spawnSync } from "node:child_process";',
-  'import { readFileSync } from "node:fs";',
-  'import { basename } from "node:path";',
-  "const [glob, ...cmd] = process.argv.slice(2);",
+// Glob to RegExp, as source lines shared by the runner and the Antigravity permission guard.
+export const GLOB_REGEXP_LINES = [
   "const toRegExp = (g) => new RegExp(\"^\" + g.replace(/[.+^$()|[\\]\\\\]/g, \"\\\\$&\")",
   "  .replace(/\\{([^}]*)\\}/g, (_, a) => \"(\" + a.split(\",\").join(\"|\") + \")\")",
   "  .replace(/\\*\\*/g, \"\\0\").replace(/\\*/g, \"[^/]*\").replace(/\\?/g, \"[^/]\").replace(/\\0/g, \".*\") + \"$\");",
-  "let file;",
-  `try { file = JSON.parse(readFileSync(0, "utf-8")).${fileField}; } catch (e) {}`,
-  "if (typeof file !== \"string\" || file === \"\" || cmd.length === 0) process.exit(0);",
-  "if (!toRegExp(glob).test(glob.includes(\"/\") ? file : basename(file))) process.exit(0);",
-  "const r = spawnSync(cmd[0], [...cmd.slice(1), file], { stdio: \"inherit\" });",
-  "process.exit(r.status ?? 1);",
-  "",
-].join("\n");
+];
+
+const PARSED_STDIN = 'JSON.parse(readFileSync(0, "utf-8"))';
+const PAYLOAD_VAR = /\bd\b/;
+
+// Reads the edited path from stdin, so the formatter needs no shell and no $FILEPATH quoting.
+// `fileExpr` is a JavaScript expression over the parsed payload `d`; a bare property path means `d.<path>`.
+export const formatRunnerSource = (fileExpr: string): string => {
+  const expr = PAYLOAD_VAR.test(fileExpr) ? fileExpr : `d.${fileExpr}`;
+  const parts = expr.split(PAYLOAD_VAR);
+  // A single use is inlined, which keeps the Claude and Cursor runner bytes unchanged.
+  const read = parts.length === 2
+    ? `try { file = ${parts.join(PARSED_STDIN)}; } catch (e) {}`
+    : `try { const d = ${PARSED_STDIN}; file = ${expr}; } catch (e) {}`;
+  return [
+    'import { spawnSync } from "node:child_process";',
+    'import { readFileSync } from "node:fs";',
+    'import { basename } from "node:path";',
+    "const [glob, ...cmd] = process.argv.slice(2);",
+    ...GLOB_REGEXP_LINES,
+    "let file;",
+    read,
+    "if (typeof file !== \"string\" || file === \"\" || cmd.length === 0) process.exit(0);",
+    "if (!toRegExp(glob).test(glob.includes(\"/\") ? file : basename(file))) process.exit(0);",
+    "const r = spawnSync(cmd[0], [...cmd.slice(1), file], { stdio: \"inherit\" });",
+    "process.exit(r.status ?? 1);",
+    "",
+  ].join("\n");
+};

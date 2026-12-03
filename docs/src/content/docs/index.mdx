@@ -1,0 +1,44 @@
+---
+title: harnessport
+description: Convert AI coding harness configurations between Claude Code, OpenCode, Cursor, Copilot, Codex CLI and Antigravity CLI, with a report of what carried and what did not.
+template: splash
+sidebar:
+  order: 0
+hero:
+  tagline: Move rules, agents, skills, commands, MCP servers, permissions, hooks and formatters between AI coding harnesses. Every item is reported as exact, lossy, dropped or blocked.
+  actions:
+    - text: Get started
+      link: getting-started/install/
+      icon: right-arrow
+    - text: View on GitHub
+      link: https://github.com/calghar/harnessport
+      icon: github
+      variant: minimal
+---
+
+import { Card, CardGrid } from "@astrojs/starlight/components";
+
+## What harnessport guarantees
+
+<CardGrid>
+  <Card title="A fidelity report" icon="document">
+    Every converted item is classified `exact`, `lossy`, `dropped` or `blocked`, with a reason. See
+    [Fidelity](concepts/fidelity/).
+  </Card>
+  <Card title="Nothing overwritten" icon="approve-check">
+    A different file at a target path is left alone and reported `blocked`. `--force` replaces it
+    and keeps a `.bak`. See [Never overwrite](concepts/never-overwrite/).
+  </Card>
+  <Card title="Permissions never weakened" icon="warning">
+    A `deny` or `ask` rule is never written as an `allow`. See
+    [Permissions](concepts/permissions/).
+  </Card>
+  <Card title="A report that can be checked" icon="magnifier">
+    `verify` converts into a temporary directory and reads the result back. See
+    [Verify the report](getting-started/verify/).
+  </Card>
+  <Card title="Configs kept in step" icon="random">
+    `check` compares every harness configured in a directory and writes nothing. See
+    [Check for drift](getting-started/check/).
+  </Card>
+</CardGrid>

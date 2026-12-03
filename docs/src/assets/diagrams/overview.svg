@@ -1,0 +1,323 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1190" viewBox="0 0 1680 1190" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" role="img" aria-labelledby="overview-title overview-desc">
+  <title id="overview-title">harnessport conversion overview</title>
+  <desc id="overview-desc">The command-line interface imports Claude Code configuration into a canonical model and exports it to Cursor. The converter registry classifies fidelity, protects destination files and preserves permission strength. The model covers eight configuration features and supports six coding harnesses.</desc>
+  <rect x="0" y="0" width="1680" height="1190" rx="0" fill="#FFFFFF" stroke="none" />
+  <g id="outputs">
+    <svg width="320" height="64" viewBox="-42 -42 4038 726" role="img" aria-label="harnessport" fill="#0B0F14" x="64" y="72" aria-hidden="true">
+      <path d="M8 0H108a8 8 0 0 1 8 8V202H297a8 8 0 0 1 8 8v14h51a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8h-51v226a8 8 0 0 1-8 8H197a8 8 0 0 1-8-8V288h-73v226a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8Z" />
+      <g transform="translate(507.500894 522) scale(0.286225403 -0.286225403)">
+        <path d="M398 655C398 817 498 911 637 911C773 911 855 821 855 671V0H1116V711C1116 980 963 1132 733 1132C574 1132 461 1058 394 911V1490H138V0H398Z" />
+        <path d="M1704 -23C1878 -23 1984 58 2033 154H2043V0H2292V747C2292 1045 2046 1132 1836 1132C1612 1132 1428 1037 1362 840L1603 791C1630 865 1707 932 1837 932C1964 932 2032 868 2032 759V754C2032 677 1950 674 1756 653C1540 630 1330 566 1330 314C1330 94 1491 -23 1704 -23ZM1771 170C1661 170 1582 220 1582 317C1582 419 1670 462 1787 478C1854 487 1999 505 2034 533V401C2034 277 1931 170 1771 170Z" />
+        <path d="M2568 0H2828V658C2828 800 2935 900 3080 900C3126 900 3181 893 3203 887V1126C3178 1130 3137 1133 3108 1133C2980 1133 2872 1060 2832 931H2820V1118H2568Z" />
+        <path d="M3661 655C3661 817 3761 911 3900 911C4036 911 4118 821 4118 671V0H4378V711C4378 980 4226 1132 3996 1132C3832 1132 3716 1052 3650 895L3647 1118H3401V0H3661Z" />
+        <path d="M5148 -23C5397 -23 5571 96 5625 277L5386 326C5351 231 5265 181 5151 181C4984 181 4871 287 4864 486H5642V568C5642 960 5404 1132 5131 1132C4811 1132 4605 896 4605 552C4605 202 4811 -23 5148 -23ZM4865 663C4877 812 4973 928 5132 928C5287 928 5374 823 5389 663Z" />
+        <path d="M6288 -23C6570 -23 6768 123 6768 335C6768 492 6667 592 6455 637L6265 677C6151 702 6106 743 6106 808C6106 884 6190 938 6300 938C6420 938 6484 876 6510 798L6742 844C6697 1017 6550 1132 6297 1132C6029 1132 5846 999 5846 792C5846 628 5949 525 6160 479L6351 438C6453 416 6502 375 6502 310C6502 234 6421 176 6293 176C6166 176 6088 229 6058 340L5815 294C5854 91 6031 -23 6288 -23Z" />
+        <path d="M7413 -23C7695 -23 7893 123 7893 335C7893 492 7792 592 7580 637L7390 677C7276 702 7231 743 7231 808C7231 884 7315 938 7425 938C7545 938 7609 876 7635 798L7867 844C7822 1017 7675 1132 7422 1132C7154 1132 6971 999 6971 792C6971 628 7074 525 7285 479L7476 438C7578 416 7627 375 7627 310C7627 234 7546 176 7418 176C7291 176 7213 229 7183 340L6940 294C6979 91 7156 -23 7413 -23Z" />
+        <path d="M8115 -418H8375V177H8386C8426 96 8513 -20 8705 -20C8970 -20 9167 190 9167 557C9167 929 8964 1132 8706 1132C8507 1132 8425 1012 8386 933H8369V1118H8115ZM8635 194C8465 194 8370 340 8370 558C8370 776 8463 918 8635 918C8811 918 8900 766 8900 558C8900 348 8809 194 8635 194Z" />
+        <path d="M9878 -23C10204 -23 10413 209 10413 553C10413 901 10204 1132 9878 1132C9552 1132 9344 901 9344 553C9344 209 9552 -23 9878 -23ZM9878 188C9697 188 9609 350 9609 554C9609 760 9697 921 9878 921C10060 921 10149 760 10149 554C10149 350 10060 188 9878 188Z" />
+        <path d="M10640 0H10900V658C10900 800 11007 900 11152 900C11198 900 11253 893 11275 887V1126C11250 1130 11209 1133 11180 1133C11052 1133 10944 1060 10904 931H10892V1118H10640Z" />
+        <path d="M12007 1118H11791V1384H11531V1118H11372V914H11531V293C11531 95 11650 -15 11864 -15C11919 -15 11981 -8 12038 9L11997 210C11972 204 11926 197 11902 197C11823 197 11791 234 11791 315V914H12007Z" />
+      </g>
+    </svg>
+    <line x1="400" y1="64" x2="400" y2="176" stroke="#E3E7EC" />
+    <path d="M5 6h22a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z M8 12l4 4-4 4m8 0h8" transform="translate(464 72)" fill="none" stroke="#0B0F14" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="480" y="159" font-size="22" font-weight="400" fill="#5B6573" text-anchor="middle" font-family="Menlo, monospace">--json</text>
+    <text x="480" y="130" font-size="22" font-weight="650" fill="#0B0F14" text-anchor="middle">Fidelity report</text>
+    <line x1="560" y1="64" x2="560" y2="176" stroke="#E3E7EC" />
+    <svg role="img" viewBox="0 0 24 24" x="594" y="70" width="36" height="36" aria-hidden="true">
+      <title>GitHub Actions</title>
+      <path fill="#2088FF" d="M10.984 13.836a.5.5 0 0 1-.353-.146l-.745-.743a.5.5 0 1 1 .706-.708l.392.391 1.181-1.18a.5.5 0 0 1 .708.707l-1.535 1.533a.504.504 0 0 1-.354.146zm9.353-.147l1.534-1.532a.5.5 0 0 0-.707-.707l-1.181 1.18-.392-.391a.5.5 0 1 0-.706.708l.746.743a.497.497 0 0 0 .706-.001zM4.527 7.452l2.557-1.585A1 1 0 0 0 7.09 4.17L4.533 2.56A1 1 0 0 0 3 3.406v3.196a1.001 1.001 0 0 0 1.527.85zm2.03-2.436L4 6.602V3.406l2.557 1.61zM24 12.5c0 1.93-1.57 3.5-3.5 3.5a3.503 3.503 0 0 1-3.46-3h-2.08a3.503 3.503 0 0 1-3.46 3 3.502 3.502 0 0 1-3.46-3h-.558c-.972 0-1.85-.399-2.482-1.042V17c0 1.654 1.346 3 3 3h.04c.244-1.693 1.7-3 3.46-3 1.93 0 3.5 1.57 3.5 3.5S13.43 24 11.5 24a3.502 3.502 0 0 1-3.46-3H8c-2.206 0-4-1.794-4-4V9.899A5.008 5.008 0 0 1 0 5c0-2.757 2.243-5 5-5s5 2.243 5 5a5.005 5.005 0 0 1-4.952 4.998A2.482 2.482 0 0 0 7.482 12h.558c.244-1.693 1.7-3 3.46-3a3.502 3.502 0 0 1 3.46 3h2.08a3.503 3.503 0 0 1 3.46-3c1.93 0 3.5 1.57 3.5 3.5zm-15 8c0 1.378 1.122 2.5 2.5 2.5s2.5-1.122 2.5-2.5-1.122-2.5-2.5-2.5S9 19.122 9 20.5zM5 9c2.206 0 4-1.794 4-4S7.206 1 5 1 1 2.794 1 5s1.794 4 4 4zm9 3.5c0-1.378-1.122-2.5-2.5-2.5S9 11.122 9 12.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5zm9 0c0-1.378-1.122-2.5-2.5-2.5S18 11.122 18 12.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5zm-13 8a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0zm2 0a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0zm12 0c0 1.93-1.57 3.5-3.5 3.5a3.503 3.503 0 0 1-3.46-3.002c-.007.001-.013.005-.021.005l-.506.017h-.017a.5.5 0 0 1-.016-.999l.506-.017c.018-.002.035.006.052.007A3.503 3.503 0 0 1 20.5 17c1.93 0 3.5 1.57 3.5 3.5zm-1 0c0-1.378-1.122-2.5-2.5-2.5S18 19.122 18 20.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5z" />
+    </svg>
+    <text x="612" y="130" font-size="22" font-weight="650" fill="#0B0F14" text-anchor="middle">CI</text>
+    <line x1="664" y1="64" x2="664" y2="176" stroke="#E3E7EC" />
+    <path d="M9 10v12m3-15a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm0 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z M9 19c0-5 4-7 9-7h4v5a4 4 0 0 0 8 0v-2m-3 3 3-3" transform="translate(716 72)" fill="none" stroke="#0B0F14" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="732" y="130" font-size="22" font-weight="650" fill="#0B0F14" text-anchor="middle">Pre-commit</text>
+    <line x1="800" y1="64" x2="800" y2="176" stroke="#E3E7EC" />
+    <rect x="812" y="72" width="32" height="32" rx="8" fill="#F4F6F8" stroke="#E3E7EC" />
+    <text x="828" y="95" font-size="21" font-weight="600" fill="#0B0F14" text-anchor="middle" font-family="Menlo, monospace">0</text>
+    <rect x="848" y="72" width="32" height="32" rx="8" fill="#F4F6F8" stroke="#E3E7EC" />
+    <text x="864" y="95" font-size="21" font-weight="600" fill="#0B0F14" text-anchor="middle" font-family="Menlo, monospace">1</text>
+    <rect x="884" y="72" width="32" height="32" rx="8" fill="#F4F6F8" stroke="#E3E7EC" />
+    <text x="900" y="95" font-size="21" font-weight="600" fill="#0B0F14" text-anchor="middle" font-family="Menlo, monospace">2</text>
+    <text x="864" y="130" font-size="22" font-weight="650" fill="#0B0F14" text-anchor="middle">Exit codes</text>
+  </g>
+  <g id="cli">
+    <rect x="64" y="224" width="864" height="80" rx="10" fill="#14B8A6" stroke="none" />
+    <text x="96" y="275" font-size="30" font-weight="700" fill="#0B0F14" text-anchor="start">harnessport CLI</text>
+    <rect x="344" y="244" width="104" height="40" rx="20" fill="#F3FCFA" stroke="none" />
+    <text x="396" y="272" font-size="21" font-weight="600" fill="#0B0F14" text-anchor="middle" font-family="Menlo, monospace">convert</text>
+    <rect x="464" y="244" width="104" height="40" rx="20" fill="#F3FCFA" stroke="none" />
+    <text x="516" y="272" font-size="21" font-weight="600" fill="#0B0F14" text-anchor="middle" font-family="Menlo, monospace">verify</text>
+    <rect x="584" y="244" width="96" height="40" rx="20" fill="#F3FCFA" stroke="none" />
+    <text x="632" y="272" font-size="21" font-weight="600" fill="#0B0F14" text-anchor="middle" font-family="Menlo, monospace">check</text>
+    <rect x="696" y="244" width="104" height="40" rx="20" fill="#F3FCFA" stroke="none" />
+    <text x="748" y="272" font-size="21" font-weight="600" fill="#0B0F14" text-anchor="middle" font-family="Menlo, monospace">detect</text>
+    <rect x="816" y="244" width="80" height="40" rx="20" fill="#F3FCFA" stroke="none" />
+    <text x="856" y="272" font-size="21" font-weight="600" fill="#0B0F14" text-anchor="middle" font-family="Menlo, monospace">list</text>
+  </g>
+  <g id="source">
+    <rect x="968" y="56" width="312" height="248" rx="10" fill="#FFFFFF" stroke="#E3E7EC" />
+    <svg width="48" height="48" viewBox="0 0 248 248" fill="none" x="992" y="80" aria-hidden="true">
+      <path d="M52.4285 162.873L98.7844 136.879L99.5485 134.602L98.7844 133.334H96.4921L88.7237 132.862L62.2346 132.153L39.3113 131.207L17.0249 130.026L11.4214 128.844L6.2 121.873L6.7094 118.447L11.4214 115.257L18.171 115.847L33.0711 116.911L55.485 118.447L71.6586 119.392L95.728 121.873H99.5485L100.058 120.337L98.7844 119.392L97.7656 118.447L74.5877 102.732L49.4995 86.1905L36.3823 76.62L29.3779 71.7757L25.8121 67.2858L24.2839 57.3608L30.6515 50.2716L39.3113 50.8623L41.4763 51.4531L50.2636 58.1879L68.9842 72.7209L93.4357 90.6804L97.0015 93.6343L98.4374 92.6652L98.6571 91.9801L97.0015 89.2625L83.757 65.2772L69.621 40.8192L63.2534 30.6579L61.5978 24.632C60.9565 22.1032 60.579 20.0111 60.579 17.4246L67.8381 7.49965L71.9133 6.19995L81.7193 7.49965L85.7946 11.0443L91.9074 24.9865L101.714 46.8451L116.996 76.62L121.453 85.4816L123.873 93.6343L124.764 96.1155H126.292V94.6976L127.566 77.9197L129.858 57.3608L132.15 30.8942L132.915 23.4505L136.608 14.4708L143.994 9.62643L149.725 12.344L154.437 19.0788L153.8 23.4505L150.998 41.6463L145.522 70.1215L141.957 89.2625H143.994L146.414 86.7813L156.093 74.0206L172.266 53.698L179.398 45.6635L187.803 36.802L193.152 32.5484H203.34L210.726 43.6549L207.415 55.1159L196.972 68.3492L188.312 79.5739L175.896 96.2095L168.191 109.585L168.882 110.689L170.738 110.53L198.755 104.504L213.91 101.787L231.994 98.7149L240.144 102.496L241.036 106.395L237.852 114.311L218.495 119.037L195.826 123.645L162.07 131.592L161.696 131.893L162.137 132.547L177.36 133.925L183.855 134.279H199.774L229.447 136.524L237.215 141.605L241.8 147.867L241.036 152.711L229.065 158.737L213.019 154.956L175.45 145.977L162.587 142.787H160.805V143.85L171.502 154.366L191.242 172.089L215.82 195.011L217.094 200.682L213.91 205.172L210.599 204.699L188.949 188.394L180.544 181.069L161.696 165.118H160.422V166.772L164.752 173.152L187.803 207.771L188.949 218.405L187.294 221.832L181.308 223.959L174.813 222.777L161.187 203.754L147.305 182.486L136.098 163.345L134.745 164.2L128.075 235.42L125.019 239.082L117.887 241.8L111.902 237.31L108.718 229.984L111.902 215.452L115.722 196.547L118.779 181.541L121.58 162.873L123.291 156.636L123.14 156.219L121.773 156.449L107.699 175.752L86.304 204.699L69.3663 222.777L65.291 224.431L58.2867 220.768L58.9235 214.27L62.8713 208.48L86.304 178.705L100.44 160.155L109.551 149.507L109.462 147.967L108.959 147.924L46.6977 188.512L35.6182 189.93L30.7788 185.44L31.4156 178.115L33.7079 175.752L52.4285 162.873Z" fill="#D97757" />
+    </svg>
+    <text x="1056" y="101" font-size="31" font-weight="700" fill="#0B0F14" text-anchor="start" font-family="Menlo, monospace">.claude/</text>
+    <text x="1056" y="129" font-size="22" font-weight="400" fill="#5B6573" text-anchor="start">Claude Code</text>
+    <rect x="984" y="144" width="280" height="96" rx="8" fill="#F4F6F8" stroke="none" />
+    <path d="M996 156v6h8" fill="none" stroke="#5B6573" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="1016" y="168" font-size="22" font-weight="400" fill="#0B0F14" text-anchor="start" font-family="Menlo, monospace">CLAUDE.md</text>
+    <path d="M996 185v6h8" fill="none" stroke="#5B6573" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="1016" y="197" font-size="22" font-weight="400" fill="#0B0F14" text-anchor="start" font-family="Menlo, monospace">agents/</text>
+    <path d="M996 214v6h8" fill="none" stroke="#5B6573" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="1016" y="226" font-size="22" font-weight="400" fill="#0B0F14" text-anchor="start" font-family="Menlo, monospace">settings.json</text>
+    <rect x="1060" y="252" width="128" height="40" rx="20" fill="#E6F8F5" stroke="none" />
+    <svg viewBox="-42 -42 448 606" role="img" aria-label="harnessport" x="1074" y="259" width="22" height="26" aria-hidden="true">
+      <path fill="#0B0F14" d="M8 0H108a8 8 0 0 1 8 8V202H297a8 8 0 0 1 8 8v14h51a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8h-51v226a8 8 0 0 1-8 8H197a8 8 0 0 1-8-8V288h-73v226a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8Z" />
+    </svg>
+    <text x="1104" y="280" font-size="22" font-weight="650" fill="#0B0F14" text-anchor="start" font-family="Menlo, monospace">import</text>
+  </g>
+  <g id="target">
+    <rect x="1304" y="56" width="312" height="248" rx="10" fill="#FFFFFF" stroke="#E3E7EC" />
+    <svg fill="none" height="48" viewBox="0 0 512 512" width="48" x="1328" y="80" aria-hidden="true">
+      <path d="m512 325.5c0 7.124 0 14.24-.041 21.364-.034 5.999-.103 11.998-.268 17.99-.356 13.068-1.124 26.245-3.448 39.169-2.359 13.109-6.205 25.306-12.266 37.222-5.958 11.703-13.746 22.419-23.029 31.709-9.29 9.29-20 17.072-31.71 23.03-11.909 6.061-24.113 9.907-37.222 12.266-12.923 2.324-26.101 3.092-39.169 3.448-5.999.165-11.991.233-17.99.268-7.123.048-14.24.041-21.364.041h-139c-7.124 0-14.24 0-21.364-.041-5.999-.035-11.998-.103-17.99-.268-13.068-.356-26.245-1.124-39.169-3.448-13.109-2.359-25.306-6.205-37.2219-12.266-11.7033-5.958-22.4194-13.746-31.7095-23.03-9.29-9.29-17.0717-19.999-23.0296-31.709-6.0608-11.909-9.90707-24.113-12.26557-37.222-2.32422-12.924-3.0921-26.101-3.448618-39.169-.164546-5.999-.2331071-11.991-.2673876-17.99-.0274244-7.124-.0274244-14.24-.0274244-21.364v-139c0-7.124 0-14.24.0411366-21.364.0342805-5.999.1028414-11.998.2673884-17.99.356517-13.068 1.124405-26.245 3.448615-39.169 2.3585-13.1091 6.20478-25.3061 12.26556-37.222 5.958-11.7034 13.7465-22.4195 23.0297-31.7095 9.29-9.29 19.9992-17.0717 31.7094-23.0296 11.9091-6.06084 24.1129-9.90711 37.2222-12.26561 12.923-2.32422 26.101-3.092104 39.169-3.448622 5.999-.164546 11.991-.233107 17.99-.2673875 7.117-.0342805 14.233-.0342805 21.357-.0342805h139c7.124 0 14.24 0 21.364.0411366 5.999.0342805 11.998.1028414 17.99.2673884 13.068.356517 26.245 1.124405 39.169 3.448615 13.109 2.3585 25.306 6.20478 37.222 12.26556 11.703 5.958 22.419 13.7465 31.709 23.0297 9.29 9.29 17.072 19.9992 23.03 31.7094 6.061 11.9091 9.907 24.1129 12.266 37.2222 2.324 12.923 3.092 26.101 3.448 39.169.165 5.999.233 11.991.268 17.99.048 7.123.041 14.24.041 21.364v139z" fill="#14120b" />
+      <path d="m186.5 4h139c7.125 0 14.231-.00004 21.341.04102 5.985.0342 11.952.10221 17.903.26562h.001c13.003.35475 25.943 1.11709 38.569 3.3877 12.775 2.29827 24.592 6.03146 36.118 11.89356v-.001c10.974 5.5867 21.052 12.8384 29.848 21.457l.847.8379c8.993 8.993 16.525 19.3594 22.292 30.6934v.001c5.678 11.1575 9.36 22.6023 11.674 34.9208l.219 1.195c2.129 11.837 2.932 23.95 3.316 36.132l.072 2.438c.164 5.958.232 11.919.266 17.904v.004c.048 7.107.041 14.207.041 21.337v129.344l-.007-.007v9.656c0 7.125 0 14.231-.041 21.341-.034 5.985-.102 11.952-.266 17.903v.001c-.354 13.003-1.117 25.943-3.387 38.569-2.227 12.376-5.8 23.853-11.351 35.037l-.543 1.08c-5.766 11.327-13.306 21.701-22.293 30.695-8.993 8.993-19.361 16.526-30.695 22.293-11.518 5.861-23.342 9.595-36.116 11.893-11.837 2.129-23.95 2.932-36.132 3.316l-2.438.072c-5.958.164-11.919.232-17.904.266h-.004c-7.107.048-14.207.041-21.337.041h-139c-7.125 0-14.231 0-21.341-.041-5.985-.034-11.952-.102-17.903-.266h-.001c-13.003-.355-25.944-1.117-38.57-3.388-12.7742-2.298-24.5914-6.031-36.1165-11.893h.001c-10.974-5.587-21.0534-12.837-29.8496-21.456l-.8467-.838c-8.7118-8.712-16.0531-18.713-21.7461-29.634l-.5459-1.06-.5439-1.081c-5.371-10.816-8.8905-21.919-11.12991-33.84l-.21973-1.196c-2.27061-12.626-3.03294-25.566-3.38769-38.569v-.001c-.16341-5.958-.23142-11.918-.26563-17.903-.02736-7.112-.02734-14.219-.02734-21.341v-139c0-7.125-.00004-14.231.04102-21.341.0342-5.985.10221-11.952.26562-17.903v-.001c.35476-13.003 1.117-25.944 3.3877-38.57 2.29828-12.7744 6.03156-24.5916 11.89356-36.1166l-.001-.001c5.7666-11.327 13.3073-21.6999 22.294-30.6934 8.9933-8.9933 19.3607-16.5261 30.6953-22.2929 11.5173-5.8615 23.3406-9.59619 36.1148-11.89458 11.837-2.12877 23.951-2.93016 36.133-3.31445l2.438-.07227c5.958-.16342 11.919-.23142 17.904-.26562l-.001-.00098c7.104-.03421 14.211-.0332 21.335-.0332z" stroke="#edecec" stroke-opacity=".2" stroke-width="8" />
+      <path d="m415.035 156.35-151.503-87.4695c-4.865-2.8094-10.868-2.8094-15.733 0l-151.4969 87.4695c-4.0897 2.362-6.6146 6.729-6.6146 11.459v176.383c0 4.73 2.5249 9.097 6.6146 11.458l151.5039 87.47c4.865 2.809 10.868 2.809 15.733 0l151.504-87.47c4.089-2.361 6.614-6.728 6.614-11.458v-176.383c0-4.73-2.525-9.097-6.614-11.459zm-9.516 18.528-146.255 253.32c-.988 1.707-3.599 1.01-3.599-.967v-165.872c0-3.314-1.771-6.379-4.644-8.044l-143.645-82.932c-1.707-.988-1.01-3.599.968-3.599h292.509c4.154 0 6.75 4.503 4.673 8.101h-.007z" fill="#edecec" />
+    </svg>
+    <text x="1392" y="101" font-size="31" font-weight="700" fill="#0B0F14" text-anchor="start" font-family="Menlo, monospace">.cursor/</text>
+    <text x="1392" y="129" font-size="22" font-weight="400" fill="#5B6573" text-anchor="start">Cursor</text>
+    <rect x="1320" y="144" width="280" height="96" rx="8" fill="#F4F6F8" stroke="none" />
+    <path d="M1332 156v6h8" fill="none" stroke="#5B6573" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="1352" y="168" font-size="22" font-weight="400" fill="#0B0F14" text-anchor="start" font-family="Menlo, monospace">rules/*.mdc</text>
+    <path d="M1332 185v6h8" fill="none" stroke="#5B6573" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="1352" y="197" font-size="22" font-weight="400" fill="#0B0F14" text-anchor="start" font-family="Menlo, monospace">hooks.json</text>
+    <path d="M1332 214v6h8" fill="none" stroke="#5B6573" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="1352" y="226" font-size="22" font-weight="400" fill="#0B0F14" text-anchor="start" font-family="Menlo, monospace">mcp.json</text>
+    <rect x="1396" y="252" width="128" height="40" rx="20" fill="#E6F8F5" stroke="none" />
+    <svg viewBox="-42 -42 448 606" role="img" aria-label="harnessport" x="1410" y="259" width="22" height="26" aria-hidden="true">
+      <path fill="#0B0F14" d="M8 0H108a8 8 0 0 1 8 8V202H297a8 8 0 0 1 8 8v14h51a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8h-51v226a8 8 0 0 1-8 8H197a8 8 0 0 1-8-8V288h-73v226a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8Z" />
+    </svg>
+    <text x="1440" y="280" font-size="22" font-weight="650" fill="#0B0F14" text-anchor="start" font-family="Menlo, monospace">export</text>
+  </g>
+  <g id="canonical-model">
+    <rect x="64" y="368" width="1552" height="768" rx="10" fill="#F4F6F8" stroke="#E3E7EC" />
+    <text x="96" y="440" font-size="48" font-weight="700" fill="#0B0F14" text-anchor="start">Canonical model</text>
+    <line x1="96" y1="464" x2="1584" y2="464" stroke="#E3E7EC" />
+    <g id="registry">
+      <svg viewBox="-42 -42 448 606" role="img" aria-label="harnessport" x="96" y="484" width="28" height="33" aria-hidden="true">
+        <path fill="#0B0F14" d="M8 0H108a8 8 0 0 1 8 8V202H297a8 8 0 0 1 8 8v14h51a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8h-51v226a8 8 0 0 1-8 8H197a8 8 0 0 1-8-8V288h-73v226a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8Z" />
+      </svg>
+      <text x="136" y="512" font-size="28" font-weight="700" fill="#0B0F14" text-anchor="start">Converter registry</text>
+      <rect x="96" y="544" width="424" height="72" rx="10" fill="#FFFFFF" stroke="#E3E7EC" />
+      <path d="M16 3 29 10 16 17 3 10 16 3Zm-13 13 13 7 13-7M3 22l13 7 13-7" transform="translate(112 564)" fill="none" stroke="#0B0F14" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="160" y="573" font-size="25" font-weight="650" fill="#0B0F14" text-anchor="start">Fidelity classifier</text>
+      <text x="160" y="600" font-size="22" font-weight="400" fill="#5B6573" text-anchor="start">exact / lossy / dropped / blocked</text>
+      <rect x="96" y="632" width="424" height="72" rx="10" fill="#FFFFFF" stroke="#E3E7EC" />
+      <path d="M16 28H5V4h14l5 5v6M18 4v6h6M9 15h7m-7 5h4 M29 23a6 6 0 1 1-12 0 6 6 0 0 1 12 0Zm-10 4 8-8" transform="translate(112 652)" fill="none" stroke="#0B0F14" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="160" y="661" font-size="25" font-weight="650" fill="#0B0F14" text-anchor="start">Never overwrite</text>
+      <text x="500" y="688" font-size="22" font-weight="400" fill="#5B6573" text-anchor="end" font-family="Menlo, monospace">writeIfNotDry</text>
+      <text x="160" y="688" font-size="22" font-weight="400" fill="#5B6573" text-anchor="start">unless --force</text>
+      <rect x="96" y="720" width="424" height="72" rx="10" fill="#FFFFFF" stroke="#E3E7EC" />
+      <path d="M16 3 27 7v9c0 6-4 10-11 13C9 26 5 22 5 16V7L16 3Z M11 16l3 3 7-7" transform="translate(112 740)" fill="none" stroke="#0B0F14" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="160" y="749" font-size="25" font-weight="650" fill="#0B0F14" text-anchor="start">Never weaken</text>
+      <text x="500" y="776" font-size="22" font-weight="400" fill="#5B6573" text-anchor="end" font-family="Menlo, monospace">permissionStatus</text>
+      <rect x="96" y="808" width="424" height="72" rx="10" fill="#FFFFFF" stroke="#E3E7EC" />
+      <path d="M4 5h10v22H4Zm14 0h10v22H18ZM7 11h4m-2-2v4m12 8h4" transform="translate(112 828)" fill="none" stroke="#0B0F14" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="160" y="837" font-size="25" font-weight="650" fill="#0B0F14" text-anchor="start">Semantic diff</text>
+      <text x="500" y="864" font-size="22" font-weight="400" fill="#5B6573" text-anchor="end" font-family="Menlo, monospace">compare.ts</text>
+      <rect x="96" y="896" width="424" height="72" rx="10" fill="#FFFFFF" stroke="#E3E7EC" />
+      <path d="M4 5h24v22H4ZM4 12h24M4 20h24M12 5v22M20 5v22" transform="translate(112 916)" fill="none" stroke="#0B0F14" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="160" y="925" font-size="25" font-weight="650" fill="#0B0F14" text-anchor="start">Support matrix</text>
+      <text x="500" y="952" font-size="22" font-weight="400" fill="#5B6573" text-anchor="end" font-family="Menlo, monospace">capabilities</text>
+    </g>
+    <g id="features">
+      <text x="552" y="512" font-size="28" font-weight="700" fill="#0B0F14" text-anchor="start">Configuration features</text>
+      <rect x="552" y="544" width="504" height="88" rx="10" fill="#FFFFFF" stroke="#E3E7EC" />
+      <rect x="568" y="568" width="40" height="40" rx="8" fill="#F4F6F8" stroke="none" />
+      <svg viewBox="-42 -42 448 606" role="img" aria-label="harnessport" x="573" y="569" width="30" height="38" aria-hidden="true">
+        <path fill="#0B0F14" d="M8 0H108a8 8 0 0 1 8 8V202H297a8 8 0 0 1 8 8v14h51a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8h-51v226a8 8 0 0 1-8 8H197a8 8 0 0 1-8-8V288h-73v226a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8Z" />
+      </svg>
+      <path d="M7 3h12l6 6v20H7ZM18 3v7h7M11 15h10m-10 5h10m-10 5h7" transform="translate(624 572)" fill="none" stroke="#0B0F14" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="672" y="583" font-size="29" font-weight="650" fill="#0B0F14" text-anchor="start">Rules</text>
+      <text x="1032" y="610" font-size="22" font-weight="400" fill="#5B6573" text-anchor="end" font-family="Menlo, monospace">AGENTS.md</text>
+      <rect x="1080" y="544" width="504" height="88" rx="10" fill="#FFFFFF" stroke="#E3E7EC" />
+      <rect x="1096" y="568" width="40" height="40" rx="8" fill="#F4F6F8" stroke="none" />
+      <svg viewBox="-42 -42 448 606" role="img" aria-label="harnessport" x="1101" y="569" width="30" height="38" aria-hidden="true">
+        <path fill="#0B0F14" d="M8 0H108a8 8 0 0 1 8 8V202H297a8 8 0 0 1 8 8v14h51a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8h-51v226a8 8 0 0 1-8 8H197a8 8 0 0 1-8-8V288h-73v226a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8Z" />
+      </svg>
+      <path d="M17 10a5 5 0 1 1-10 0 5 5 0 0 1 10 0ZM3 27v-3a6 6 0 0 1 6-6h6a6 6 0 0 1 6 6v3 M22 6a5 5 0 0 1 0 9m2 3a6 6 0 0 1 5 6v3" transform="translate(1152 572)" fill="none" stroke="#0B0F14" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="1200" y="583" font-size="29" font-weight="650" fill="#0B0F14" text-anchor="start">Agents</text>
+      <text x="1560" y="610" font-size="22" font-weight="400" fill="#5B6573" text-anchor="end" font-family="Menlo, monospace">.claude/agents/*.md</text>
+      <rect x="552" y="656" width="504" height="88" rx="10" fill="#FFFFFF" stroke="#E3E7EC" />
+      <rect x="568" y="680" width="40" height="40" rx="8" fill="#F4F6F8" stroke="none" />
+      <svg viewBox="-42 -42 448 606" role="img" aria-label="harnessport" x="573" y="681" width="30" height="38" aria-hidden="true">
+        <path fill="#0B0F14" d="M8 0H108a8 8 0 0 1 8 8V202H297a8 8 0 0 1 8 8v14h51a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8h-51v226a8 8 0 0 1-8 8H197a8 8 0 0 1-8-8V288h-73v226a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8Z" />
+      </svg>
+      <path d="M16 8c-4-4-8-4-13-3v20c5-1 9-1 13 3 4-4 8-4 13-3V5c-5-1-9-1-13 3Zm0 0v20 M7 10c2 0 4 0 6 2m6 0c2-2 4-2 6-2" transform="translate(624 684)" fill="none" stroke="#0B0F14" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="672" y="695" font-size="29" font-weight="650" fill="#0B0F14" text-anchor="start">Skills</text>
+      <text x="1032" y="722" font-size="22" font-weight="400" fill="#5B6573" text-anchor="end" font-family="Menlo, monospace">SKILL.md</text>
+      <rect x="1080" y="656" width="504" height="88" rx="10" fill="#FFFFFF" stroke="#E3E7EC" />
+      <rect x="1096" y="680" width="40" height="40" rx="8" fill="#F4F6F8" stroke="none" />
+      <svg viewBox="-42 -42 448 606" role="img" aria-label="harnessport" x="1101" y="681" width="30" height="38" aria-hidden="true">
+        <path fill="#0B0F14" d="M8 0H108a8 8 0 0 1 8 8V202H297a8 8 0 0 1 8 8v14h51a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8h-51v226a8 8 0 0 1-8 8H197a8 8 0 0 1-8-8V288h-73v226a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8Z" />
+      </svg>
+      <path d="M5 8l8 8-8 8m12 0h10" transform="translate(1152 684)" fill="none" stroke="#0B0F14" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="1200" y="695" font-size="29" font-weight="650" fill="#0B0F14" text-anchor="start">Commands</text>
+      <text x="1560" y="722" font-size="22" font-weight="400" fill="#5B6573" text-anchor="end" font-family="Menlo, monospace">.claude/commands/*.md</text>
+      <rect x="552" y="768" width="504" height="88" rx="10" fill="#FFFFFF" stroke="#E3E7EC" />
+      <rect x="568" y="792" width="40" height="40" rx="8" fill="#F4F6F8" stroke="none" />
+      <svg viewBox="-42 -42 448 606" role="img" aria-label="harnessport" x="573" y="793" width="30" height="38" aria-hidden="true">
+        <path fill="#0B0F14" d="M8 0H108a8 8 0 0 1 8 8V202H297a8 8 0 0 1 8 8v14h51a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8h-51v226a8 8 0 0 1-8 8H197a8 8 0 0 1-8-8V288h-73v226a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8Z" />
+      </svg>
+      <path d="M5 5h22v9H5Zm0 13h22v9H5ZM9 9.5h2m-2 13h2m5-13h7m-7 13h7" transform="translate(624 796)" fill="none" stroke="#0B0F14" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="672" y="807" font-size="29" font-weight="650" fill="#0B0F14" text-anchor="start">MCP Servers</text>
+      <text x="1032" y="834" font-size="22" font-weight="400" fill="#5B6573" text-anchor="end" font-family="Menlo, monospace">.mcp.json</text>
+      <rect x="1080" y="768" width="504" height="88" rx="10" fill="#FFFFFF" stroke="#E3E7EC" />
+      <rect x="1096" y="792" width="40" height="40" rx="8" fill="#F4F6F8" stroke="none" />
+      <svg viewBox="-42 -42 448 606" role="img" aria-label="harnessport" x="1101" y="793" width="30" height="38" aria-hidden="true">
+        <path fill="#0B0F14" d="M8 0H108a8 8 0 0 1 8 8V202H297a8 8 0 0 1 8 8v14h51a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8h-51v226a8 8 0 0 1-8 8H197a8 8 0 0 1-8-8V288h-73v226a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8Z" />
+      </svg>
+      <path d="M6 14h20v15H6Zm4 0V9a6 6 0 0 1 12 0v5m-6 6v3" transform="translate(1152 796)" fill="none" stroke="#0B0F14" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="1200" y="807" font-size="29" font-weight="650" fill="#0B0F14" text-anchor="start">Permissions</text>
+      <text x="1560" y="834" font-size="22" font-weight="400" fill="#5B6573" text-anchor="end" font-family="Menlo, monospace">.cursor/cli.json</text>
+      <rect x="552" y="880" width="504" height="88" rx="10" fill="#FFFFFF" stroke="#E3E7EC" />
+      <rect x="568" y="904" width="40" height="40" rx="8" fill="#F4F6F8" stroke="none" />
+      <svg viewBox="-42 -42 448 606" role="img" aria-label="harnessport" x="573" y="905" width="30" height="38" aria-hidden="true">
+        <path fill="#0B0F14" d="M8 0H108a8 8 0 0 1 8 8V202H297a8 8 0 0 1 8 8v14h51a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8h-51v226a8 8 0 0 1-8 8H197a8 8 0 0 1-8-8V288h-73v226a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8Z" />
+      </svg>
+      <path d="M19 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm-3 3v11a7 7 0 0 0 14 0v-6l-4 4" transform="translate(624 908)" fill="none" stroke="#0B0F14" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="672" y="919" font-size="29" font-weight="650" fill="#0B0F14" text-anchor="start">Hooks</text>
+      <text x="1032" y="946" font-size="22" font-weight="400" fill="#5B6573" text-anchor="end" font-family="Menlo, monospace">.cursor/hooks.json</text>
+      <rect x="1080" y="880" width="504" height="88" rx="10" fill="#FFFFFF" stroke="#E3E7EC" />
+      <rect x="1096" y="904" width="40" height="40" rx="8" fill="#F4F6F8" stroke="none" />
+      <svg viewBox="-42 -42 448 606" role="img" aria-label="harnessport" x="1101" y="905" width="30" height="38" aria-hidden="true">
+        <path fill="#0B0F14" d="M8 0H108a8 8 0 0 1 8 8V202H297a8 8 0 0 1 8 8v14h51a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8h-51v226a8 8 0 0 1-8 8H197a8 8 0 0 1-8-8V288h-73v226a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8Z" />
+      </svg>
+      <path d="M4 7h24M4 13h15M10 19h18M4 25h19M4 19h1" transform="translate(1152 908)" fill="none" stroke="#0B0F14" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="1200" y="919" font-size="29" font-weight="650" fill="#0B0F14" text-anchor="start">Formatters</text>
+      <text x="1560" y="946" font-size="22" font-weight="400" fill="#5B6573" text-anchor="end" font-family="Menlo, monospace">.claude/settings.json</text>
+    </g>
+    <g id="tools-and-fidelity">
+      <rect x="96" y="1000" width="1488" height="104" rx="10" fill="#FFFFFF" stroke="#E3E7EC" />
+      <svg width="36" height="36" viewBox="0 0 248 248" fill="none" x="174" y="1018" aria-hidden="true">
+        <path d="M52.4285 162.873L98.7844 136.879L99.5485 134.602L98.7844 133.334H96.4921L88.7237 132.862L62.2346 132.153L39.3113 131.207L17.0249 130.026L11.4214 128.844L6.2 121.873L6.7094 118.447L11.4214 115.257L18.171 115.847L33.0711 116.911L55.485 118.447L71.6586 119.392L95.728 121.873H99.5485L100.058 120.337L98.7844 119.392L97.7656 118.447L74.5877 102.732L49.4995 86.1905L36.3823 76.62L29.3779 71.7757L25.8121 67.2858L24.2839 57.3608L30.6515 50.2716L39.3113 50.8623L41.4763 51.4531L50.2636 58.1879L68.9842 72.7209L93.4357 90.6804L97.0015 93.6343L98.4374 92.6652L98.6571 91.9801L97.0015 89.2625L83.757 65.2772L69.621 40.8192L63.2534 30.6579L61.5978 24.632C60.9565 22.1032 60.579 20.0111 60.579 17.4246L67.8381 7.49965L71.9133 6.19995L81.7193 7.49965L85.7946 11.0443L91.9074 24.9865L101.714 46.8451L116.996 76.62L121.453 85.4816L123.873 93.6343L124.764 96.1155H126.292V94.6976L127.566 77.9197L129.858 57.3608L132.15 30.8942L132.915 23.4505L136.608 14.4708L143.994 9.62643L149.725 12.344L154.437 19.0788L153.8 23.4505L150.998 41.6463L145.522 70.1215L141.957 89.2625H143.994L146.414 86.7813L156.093 74.0206L172.266 53.698L179.398 45.6635L187.803 36.802L193.152 32.5484H203.34L210.726 43.6549L207.415 55.1159L196.972 68.3492L188.312 79.5739L175.896 96.2095L168.191 109.585L168.882 110.689L170.738 110.53L198.755 104.504L213.91 101.787L231.994 98.7149L240.144 102.496L241.036 106.395L237.852 114.311L218.495 119.037L195.826 123.645L162.07 131.592L161.696 131.893L162.137 132.547L177.36 133.925L183.855 134.279H199.774L229.447 136.524L237.215 141.605L241.8 147.867L241.036 152.711L229.065 158.737L213.019 154.956L175.45 145.977L162.587 142.787H160.805V143.85L171.502 154.366L191.242 172.089L215.82 195.011L217.094 200.682L213.91 205.172L210.599 204.699L188.949 188.394L180.544 181.069L161.696 165.118H160.422V166.772L164.752 173.152L187.803 207.771L188.949 218.405L187.294 221.832L181.308 223.959L174.813 222.777L161.187 203.754L147.305 182.486L136.098 163.345L134.745 164.2L128.075 235.42L125.019 239.082L117.887 241.8L111.902 237.31L108.718 229.984L111.902 215.452L115.722 196.547L118.779 181.541L121.58 162.873L123.291 156.636L123.14 156.219L121.773 156.449L107.699 175.752L86.304 204.699L69.3663 222.777L65.291 224.431L58.2867 220.768L58.9235 214.27L62.8713 208.48L86.304 178.705L100.44 160.155L109.551 149.507L109.462 147.967L108.959 147.924L46.6977 188.512L35.6182 189.93L30.7788 185.44L31.4156 178.115L33.7079 175.752L52.4285 162.873Z" fill="#D97757" />
+      </svg>
+      <text x="192" y="1083" font-size="22" font-weight="600" fill="#0B0F14" text-anchor="middle">Claude Code</text>
+      <svg width="34" height="34" viewBox="0 0 240 300" fill="none" x="331" y="1019" aria-hidden="true">
+        <path d="M180 240H60V120H180V240Z" fill="#1F1F1F" fill-opacity="0.2" />
+        <path d="M180 60H60V240H180V60ZM240 300H0V0H240V300Z" fill="#1F1F1F" />
+      </svg>
+      <text x="348" y="1083" font-size="22" font-weight="600" fill="#0B0F14" text-anchor="middle">OpenCode</text>
+      <svg fill="none" height="32" viewBox="0 0 512 512" width="32" x="472" y="1020" aria-hidden="true">
+        <path d="m512 325.5c0 7.124 0 14.24-.041 21.364-.034 5.999-.103 11.998-.268 17.99-.356 13.068-1.124 26.245-3.448 39.169-2.359 13.109-6.205 25.306-12.266 37.222-5.958 11.703-13.746 22.419-23.029 31.709-9.29 9.29-20 17.072-31.71 23.03-11.909 6.061-24.113 9.907-37.222 12.266-12.923 2.324-26.101 3.092-39.169 3.448-5.999.165-11.991.233-17.99.268-7.123.048-14.24.041-21.364.041h-139c-7.124 0-14.24 0-21.364-.041-5.999-.035-11.998-.103-17.99-.268-13.068-.356-26.245-1.124-39.169-3.448-13.109-2.359-25.306-6.205-37.2219-12.266-11.7033-5.958-22.4194-13.746-31.7095-23.03-9.29-9.29-17.0717-19.999-23.0296-31.709-6.0608-11.909-9.90707-24.113-12.26557-37.222-2.32422-12.924-3.0921-26.101-3.448618-39.169-.164546-5.999-.2331071-11.991-.2673876-17.99-.0274244-7.124-.0274244-14.24-.0274244-21.364v-139c0-7.124 0-14.24.0411366-21.364.0342805-5.999.1028414-11.998.2673884-17.99.356517-13.068 1.124405-26.245 3.448615-39.169 2.3585-13.1091 6.20478-25.3061 12.26556-37.222 5.958-11.7034 13.7465-22.4195 23.0297-31.7095 9.29-9.29 19.9992-17.0717 31.7094-23.0296 11.9091-6.06084 24.1129-9.90711 37.2222-12.26561 12.923-2.32422 26.101-3.092104 39.169-3.448622 5.999-.164546 11.991-.233107 17.99-.2673875 7.117-.0342805 14.233-.0342805 21.357-.0342805h139c7.124 0 14.24 0 21.364.0411366 5.999.0342805 11.998.1028414 17.99.2673884 13.068.356517 26.245 1.124405 39.169 3.448615 13.109 2.3585 25.306 6.20478 37.222 12.26556 11.703 5.958 22.419 13.7465 31.709 23.0297 9.29 9.29 17.072 19.9992 23.03 31.7094 6.061 11.9091 9.907 24.1129 12.266 37.2222 2.324 12.923 3.092 26.101 3.448 39.169.165 5.999.233 11.991.268 17.99.048 7.123.041 14.24.041 21.364v139z" fill="#14120b" />
+        <path d="m186.5 4h139c7.125 0 14.231-.00004 21.341.04102 5.985.0342 11.952.10221 17.903.26562h.001c13.003.35475 25.943 1.11709 38.569 3.3877 12.775 2.29827 24.592 6.03146 36.118 11.89356v-.001c10.974 5.5867 21.052 12.8384 29.848 21.457l.847.8379c8.993 8.993 16.525 19.3594 22.292 30.6934v.001c5.678 11.1575 9.36 22.6023 11.674 34.9208l.219 1.195c2.129 11.837 2.932 23.95 3.316 36.132l.072 2.438c.164 5.958.232 11.919.266 17.904v.004c.048 7.107.041 14.207.041 21.337v129.344l-.007-.007v9.656c0 7.125 0 14.231-.041 21.341-.034 5.985-.102 11.952-.266 17.903v.001c-.354 13.003-1.117 25.943-3.387 38.569-2.227 12.376-5.8 23.853-11.351 35.037l-.543 1.08c-5.766 11.327-13.306 21.701-22.293 30.695-8.993 8.993-19.361 16.526-30.695 22.293-11.518 5.861-23.342 9.595-36.116 11.893-11.837 2.129-23.95 2.932-36.132 3.316l-2.438.072c-5.958.164-11.919.232-17.904.266h-.004c-7.107.048-14.207.041-21.337.041h-139c-7.125 0-14.231 0-21.341-.041-5.985-.034-11.952-.102-17.903-.266h-.001c-13.003-.355-25.944-1.117-38.57-3.388-12.7742-2.298-24.5914-6.031-36.1165-11.893h.001c-10.974-5.587-21.0534-12.837-29.8496-21.456l-.8467-.838c-8.7118-8.712-16.0531-18.713-21.7461-29.634l-.5459-1.06-.5439-1.081c-5.371-10.816-8.8905-21.919-11.12991-33.84l-.21973-1.196c-2.27061-12.626-3.03294-25.566-3.38769-38.569v-.001c-.16341-5.958-.23142-11.918-.26563-17.903-.02736-7.112-.02734-14.219-.02734-21.341v-139c0-7.125-.00004-14.231.04102-21.341.0342-5.985.10221-11.952.26562-17.903v-.001c.35476-13.003 1.117-25.944 3.3877-38.57 2.29828-12.7744 6.03156-24.5916 11.89356-36.1166l-.001-.001c5.7666-11.327 13.3073-21.6999 22.294-30.6934 8.9933-8.9933 19.3607-16.5261 30.6953-22.2929 11.5173-5.8615 23.3406-9.59619 36.1148-11.89458 11.837-2.12877 23.951-2.93016 36.133-3.31445l2.438-.07227c5.958-.16342 11.919-.23142 17.904-.26562l-.001-.00098c7.104-.03421 14.211-.0332 21.335-.0332z" stroke="#edecec" stroke-opacity=".2" stroke-width="8" />
+        <path d="m415.035 156.35-151.503-87.4695c-4.865-2.8094-10.868-2.8094-15.733 0l-151.4969 87.4695c-4.0897 2.362-6.6146 6.729-6.6146 11.459v176.383c0 4.73 2.5249 9.097 6.6146 11.458l151.5039 87.47c4.865 2.809 10.868 2.809 15.733 0l151.504-87.47c4.089-2.361 6.614-6.728 6.614-11.458v-176.383c0-4.73-2.525-9.097-6.614-11.459zm-9.516 18.528-146.255 253.32c-.988 1.707-3.599 1.01-3.599-.967v-165.872c0-3.314-1.771-6.379-4.644-8.044l-143.645-82.932c-1.707-.988-1.01-3.599.968-3.599h292.509c4.154 0 6.75 4.503 4.673 8.101h-.007z" fill="#edecec" />
+      </svg>
+      <text x="488" y="1083" font-size="22" font-weight="600" fill="#0B0F14" text-anchor="middle">Cursor</text>
+      <svg width="36" height="36" viewBox="0 0 24 24" x="626" y="1018" aria-hidden="true">
+        <path d="M23.922 16.992c-.861 1.495-5.859 5.023-11.922 5.023-6.063 0-11.061-3.528-11.922-5.023A.641.641 0 0 1 0 16.736v-2.869a.841.841 0 0 1 .053-.22c.372-.935 1.347-2.292 2.605-2.656.167-.429.414-1.055.644-1.517a10.195 10.195 0 0 1-.052-1.086c0-1.331.282-2.499 1.132-3.368.397-.406.89-.717 1.474-.952 1.399-1.136 3.392-2.093 6.122-2.093 2.731 0 4.767.957 6.166 2.093.584.235 1.077.546 1.474.952.85.869 1.132 2.037 1.132 3.368 0 .368-.014.733-.052 1.086.23.462.477 1.088.644 1.517 1.258.364 2.233 1.721 2.605 2.656a.832.832 0 0 1 .053.22v2.869a.641.641 0 0 1-.078.256ZM12.172 11h-.344a4.323 4.323 0 0 1-.355.508C10.703 12.455 9.555 13 7.965 13c-1.725 0-2.989-.359-3.782-1.259a2.005 2.005 0 0 1-.085-.104L4 11.741v6.585c1.435.779 4.514 2.179 8 2.179 3.486 0 6.565-1.4 8-2.179v-6.585l-.098-.104s-.033.045-.085.104c-.793.9-2.057 1.259-3.782 1.259-1.59 0-2.738-.545-3.508-1.492a4.323 4.323 0 0 1-.355-.508h-.016.016Zm.641-2.935c.136 1.057.403 1.913.878 2.497.442.544 1.134.938 2.344.938 1.573 0 2.292-.337 2.657-.751.384-.435.558-1.15.558-2.361 0-1.14-.243-1.847-.705-2.319-.477-.488-1.319-.862-2.824-1.025-1.487-.161-2.192.138-2.533.529-.269.307-.437.808-.438 1.578v.021c0 .265.021.562.063.893Zm-1.626 0c.042-.331.063-.628.063-.894v-.02c-.001-.77-.169-1.271-.438-1.578-.341-.391-1.046-.69-2.533-.529-1.505.163-2.347.537-2.824 1.025-.462.472-.705 1.179-.705 2.319 0 1.211.175 1.926.558 2.361.365.414 1.084.751 2.657.751 1.21 0 1.902-.394 2.344-.938.475-.584.742-1.44.878-2.497Z" />
+        <path d="M14.5 14.25a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1Zm-5 0a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1Z" />
+      </svg>
+      <text x="644" y="1083" font-size="22" font-weight="600" fill="#0B0F14" text-anchor="middle">GitHub Copilot</text>
+      <svg width="66" height="66" viewBox="0 0 716 716" fill="none" x="775" y="1003" aria-hidden="true">
+        <path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black" />
+      </svg>
+      <text x="808" y="1083" font-size="22" font-weight="600" fill="#0B0F14" text-anchor="middle">Codex CLI</text>
+      <svg width="54" height="54" viewBox="0 0 136 136" fill="none" x="945" y="1009" aria-hidden="true">
+        <circle class="fav-bg" cx="68" cy="68" r="65" fill="#FFFFFF" />
+        <g transform="translate(12 10)">
+          <path d="M89.6992 93.695C94.3659 97.195 101.366 94.8617 94.9492 88.445C75.6992 69.7783 79.7825 18.445 55.8659 18.445C31.9492 18.445 36.0325 69.7783 16.7825 88.445C9.78251 95.445 17.3658 97.195 22.0325 93.695C40.1159 81.445 38.9492 59.8617 55.8659 59.8617C72.7825 59.8617 71.6159 81.445 89.6992 93.695Z" fill="#3186FF" />
+          <mask id="footer-antigravity-ag_fav_m" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="13" y="18" width="85" height="78">
+            <path d="M89.6992 93.695C94.3659 97.195 101.366 94.8617 94.9492 88.445C75.6992 69.7783 79.7825 18.445 55.8659 18.445C31.9492 18.445 36.0325 69.7783 16.7825 88.445C9.78251 95.445 17.3658 97.195 22.0325 93.695C40.1159 81.445 38.9492 59.8617 55.8659 59.8617C72.7825 59.8617 71.6159 81.445 89.6992 93.695Z" fill="black" />
+          </mask>
+          <g mask="url(#footer-antigravity-ag_fav_m)">
+            <g filter="url(#footer-antigravity-ag_fav_f0)">
+              <ellipse cx="22.7873" cy="26.8098" rx="22.7873" ry="26.8098" transform="matrix(-0.112784 0.99362 -0.99362 -0.112781 66.2473 -15.5344)" fill="#FFE432" />
+            </g>
+            <g filter="url(#footer-antigravity-ag_fav_f1)">
+              <ellipse cx="96.491" cy="35.1231" rx="29.5007" ry="30.1492" transform="rotate(76.9243 96.491 35.1231)" fill="#FC413D" />
+            </g>
+            <g filter="url(#footer-antigravity-ag_fav_f2)">
+              <ellipse cx="9.02988" cy="41.6647" rx="30.832" ry="39.9417" transform="rotate(74.1257 9.02988 41.6647)" fill="#00B95C" />
+            </g>
+            <g filter="url(#footer-antigravity-ag_fav_f3)">
+              <ellipse cx="11.2212" cy="42.8915" rx="30.22" ry="33.2695" transform="rotate(45.6065 11.2212 42.8915)" fill="#00B95C" />
+            </g>
+            <g filter="url(#footer-antigravity-ag_fav_f4)">
+              <ellipse cx="75.7546" cy="104.822" rx="29.0177" ry="27.943" transform="rotate(76.9243 75.7546 104.822)" fill="#3186FF" />
+            </g>
+            <g filter="url(#footer-antigravity-ag_fav_f5)">
+              <ellipse cx="33.5661" cy="35.4043" rx="33.5661" ry="35.4043" transform="matrix(-0.409539 0.912293 -0.912294 -0.409537 101.25 -15.1674)" fill="#FBBC04" />
+            </g>
+            <g filter="url(#footer-antigravity-ag_fav_f6)">
+              <path d="M2.56802 149.695C-15.8116 142.48 15.5987 83.1163 23.4093 63.2203C31.22 43.3244 52.4514 33.0447 70.831 40.26C89.2107 47.4753 110.996 87.2162 103.185 107.112C95.3742 127.008 20.9477 156.91 2.56802 149.695Z" fill="#3186FF" />
+            </g>
+            <g filter="url(#footer-antigravity-ag_fav_f7)">
+              <path d="M113.934 75.8079C109.013 81.5509 96.1724 78.6224 85.253 69.2667C74.3335 59.911 69.4704 47.6711 74.391 41.928C79.3116 36.185 92.1525 39.1136 103.072 48.4692C113.991 57.8249 118.855 70.0648 113.934 75.8079Z" fill="#749BFF" />
+            </g>
+            <g filter="url(#footer-antigravity-ag_fav_f8)">
+              <ellipse cx="92.611" cy="23.7962" rx="44.2411" ry="27.5016" transform="rotate(34.0763 92.611 23.7962)" fill="#FC413D" />
+            </g>
+            <g filter="url(#footer-antigravity-ag_fav_f9)">
+              <ellipse cx="23.4949" cy="29.5887" rx="23.7071" ry="13.7869" transform="rotate(112.516 23.4949 29.5887)" fill="#FFEE48" />
+            </g>
+          </g>
+        </g>
+        <defs>
+          <filter id="footer-antigravity-ag_fav_f0" x="2.49348" y="-26.5423" width="69.0899" height="61.2525" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="3.89034" />
+          </filter>
+          <filter id="footer-antigravity-ag_fav_f1" x="28.7524" y="-32.0333" width="135.477" height="134.313" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="18.8078" />
+          </filter>
+          <filter id="footer-antigravity-ag_fav_f2" x="-62.2884" y="-21.9253" width="142.637" height="127.18" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="15.9884" />
+          </filter>
+          <filter id="footer-antigravity-ag_fav_f3" x="-52.5697" y="-20.8346" width="127.582" height="127.452" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="15.9884" />
+          </filter>
+          <filter id="footer-antigravity-ag_fav_f4" x="17.3619" y="45.4646" width="116.786" height="118.715" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="15.1937" />
+          </filter>
+          <filter id="footer-antigravity-ag_fav_f5" x="-7.44765" y="-60.4737" width="125.303" height="122.858" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="13.7698" />
+          </filter>
+          <filter id="footer-antigravity-ag_fav_f6" x="-27.7086" y="13.3597" width="157.119" height="162.029" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="12.297" />
+          </filter>
+          <filter id="footer-antigravity-ag_fav_f7" x="50.4638" y="16.981" width="87.3973" height="83.7738" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="11.0036" />
+          </filter>
+          <filter id="footer-antigravity-ag_fav_f8" x="34.2604" y="-28.457" width="116.701" height="104.506" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="9.29385" />
+          </filter>
+          <filter id="footer-antigravity-ag_fav_f9" x="-15.1522" y="-15.9493" width="77.2941" height="91.076" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="11.5027" />
+          </filter>
+        </defs>
+      </svg>
+      <text x="972" y="1083" font-size="22" font-weight="600" fill="#0B0F14" text-anchor="middle">Antigravity CLI</text>
+      <line x1="1088" y1="1016" x2="1088" y2="1088" stroke="#E3E7EC" />
+      <text x="1152" y="1033" font-size="22" font-weight="700" fill="#0B0F14" text-anchor="start">Fidelity status</text>
+      <rect x="1152" y="1048" width="80" height="32" rx="16" fill="#E4F6F2" stroke="none" />
+      <text x="1192" y="1071" font-size="21" font-weight="650" fill="#0F766E" text-anchor="middle" font-family="Menlo, monospace">exact</text>
+      <rect x="1240" y="1048" width="80" height="32" rx="16" fill="#FCF0DD" stroke="none" />
+      <text x="1280" y="1071" font-size="21" font-weight="650" fill="#B45309" text-anchor="middle" font-family="Menlo, monospace">lossy</text>
+      <rect x="1328" y="1048" width="112" height="32" rx="16" fill="#EEF1F5" stroke="none" />
+      <text x="1384" y="1071" font-size="21" font-weight="650" fill="#475569" text-anchor="middle" font-family="Menlo, monospace">dropped</text>
+      <rect x="1448" y="1048" width="112" height="32" rx="16" fill="#FCE9EF" stroke="none" />
+      <text x="1504" y="1071" font-size="21" font-weight="650" fill="#BE123C" text-anchor="middle" font-family="Menlo, monospace">blocked</text>
+    </g>
+  </g>
+  <g id="conversion-flow">
+    <rect x="484" y="368" width="24" height="4" rx="2" fill="#14B8A6" stroke="none" />
+    <rect x="1112" y="368" width="24" height="4" rx="2" fill="#14B8A6" stroke="none" />
+    <rect x="1448" y="368" width="24" height="4" rx="2" fill="#14B8A6" stroke="none" />
+    <path d="M496 318V354" stroke="#14B8A6" stroke-width="4" />
+    <path d="M496 368l-9 -14h18Z" fill="#14B8A6" />
+    <path d="M496 304l-9 14h18Z" fill="#14B8A6" />
+    <path d="M1124 304V354" stroke="#14B8A6" stroke-width="4" />
+    <path d="M1124 368l-9 -14h18Z" fill="#14B8A6" />
+    <path d="M1460 368V318" stroke="#14B8A6" stroke-width="4" />
+    <path d="M1460 304l-9 14h18Z" fill="#14B8A6" />
+  </g>
+</svg>

@@ -26,7 +26,7 @@ harnessport --version
 ```
 
 ```
-0.5.0
+0.5.1
 ```
 
 `harnessport --help` lists the five commands:

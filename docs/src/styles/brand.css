@@ -1,0 +1,108 @@
+/*
+ * harnessport palette: ink #0B0F14 (the logo mark), teal #14B8A6 as the only accent. Amber, coral,
+ * violet, sky and lime appear only as Starlight aside colours and fidelity statuses.
+ * System font stacks only; nothing is fetched. Text pairs hold WCAG AA (4.5:1).
+ */
+
+:root {
+  /* Dark theme: ink surfaces, teal accent. Accent button text is Starlight's inverted text (black). */
+  --sl-color-accent-low: #0a3a37;
+  --sl-color-accent: #14b8a6;
+  --sl-color-accent-high: #5eead4;
+
+  --sl-color-black: #0b0f14;
+  --sl-color-gray-6: #141a22;
+  --sl-color-gray-5: #232b36;
+
+  --sl-color-blue-low: #082f49;
+  --sl-color-blue: #0ea5e9;
+  --sl-color-blue-high: #7dd3fc;
+  --sl-color-purple-low: #2e1065;
+  --sl-color-purple: #8b5cf6;
+  --sl-color-purple-high: #c4b5fd;
+  --sl-color-orange-low: #451a03;
+  --sl-color-orange: #f59e0b;
+  --sl-color-orange-high: #fcd34d;
+  --sl-color-red-low: #4c0519;
+  --sl-color-red: #f43f5e;
+  --sl-color-red-high: #fda4af;
+  --sl-color-green-low: #1a2e05;
+  --sl-color-green: #84cc16;
+  --sl-color-green-high: #bef264;
+
+  --hp-status-exact: #5eead4;
+  --hp-status-lossy: #fcd34d;
+  --hp-status-dropped: #cbd5e1;
+  --hp-status-blocked: #fda4af;
+}
+
+:root[data-theme="light"] {
+  /* Light theme: the accent steps down to a teal that holds 4.5:1 with white button text. */
+  --sl-color-accent-low: #ccfbf1;
+  --sl-color-accent: #0f766e;
+  --sl-color-accent-high: #115e59;
+
+  --sl-color-blue-low: #e0f2fe;
+  --sl-color-blue: #0369a1;
+  --sl-color-blue-high: #075985;
+  --sl-color-purple-low: #ede9fe;
+  --sl-color-purple: #6d28d9;
+  --sl-color-purple-high: #5b21b6;
+  --sl-color-orange-low: #fef3c7;
+  --sl-color-orange: #b45309;
+  --sl-color-orange-high: #92400e;
+  --sl-color-red-low: #ffe4e6;
+  --sl-color-red: #be123c;
+  --sl-color-red-high: #9f1239;
+  --sl-color-green-low: #ecfccb;
+  --sl-color-green: #4d7c0f;
+  --sl-color-green-high: #3f6212;
+
+  --hp-status-exact: #0f766e;
+  --hp-status-lossy: #92400e;
+  --hp-status-dropped: #475569;
+  --hp-status-blocked: #9f1239;
+}
+
+/* Fidelity statuses, for use in tables: <span class="status-exact">exact</span> */
+.status-exact,
+.status-lossy,
+.status-dropped,
+.status-blocked {
+  display: inline-block;
+  padding: 0 0.5em;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-family: var(--sl-font-mono);
+  font-size: var(--sl-text-xs);
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.status-exact {
+  color: var(--hp-status-exact);
+}
+
+.status-lossy {
+  color: var(--hp-status-lossy);
+}
+
+.status-dropped {
+  color: var(--hp-status-dropped);
+}
+
+.status-blocked {
+  color: var(--hp-status-blocked);
+}
+
+/* Landing page: accent the guarantee cards. */
+.sl-link-card {
+  border-top: 3px solid var(--sl-color-accent);
+}
+
+.trademark-notice {
+  margin-top: 1rem;
+  color: var(--sl-color-gray-3);
+  font-size: var(--sl-text-xs);
+  text-align: center;
+}

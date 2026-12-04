@@ -7,6 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-04
+
+### Added
+
+- Added a docs site at `https://calghar.github.io/harnessport/`, built with Astro Starlight from `docs/` and deployed by `.github/workflows/docs.yml`
+- Added the harnessport logo, wordmark lockups and favicon under `docs/src/assets/brand/`
+- Added an overview diagram, `docs/src/assets/diagrams/overview.svg`, with a PNG export shown in the README
+- Added official tool logos under `docs/src/assets/logos/`, with their sources recorded in `SOURCES.md`
+
+### Changed
+
+- Changed `README.md` to a short landing page with the logo, badges, overview diagram and support matrix; the detail moved to the docs site
+- Changed `npm run docs:matrix` and `npm run docs:check` to cover the docs support-matrix page as well as `README.md`
+- Changed the `package.json` `homepage` to the docs site
+- Changed `prepublishOnly` to run `npm run build` before `npm run check`
+
+### Fixed
+
+- Fixed the hook docs listing a fail-closed `PreCompact` as `dropped` on Cursor and Antigravity; they now say it is `blocked` and `convert` exits `2`
+- Fixed the Cursor hook docs giving "no `Notification` event" as the drop reason; they now give the Third-Party Imports reason `convert` prints
+- Fixed the hook docs omitting the Cursor events beyond guardrails and the hooks Copilot and Codex refuse; each page now lists them
+
 ## [0.5.0] - 2026-11-29
 
 ### Added
@@ -237,7 +259,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   formatters between Claude Code, OpenCode, Cursor, Windsurf, GitHub Copilot, and Codex CLI.
 - `convert`, `detect`, and `list` commands, with `--dry-run` on `convert`.
 
-[Unreleased]: https://github.com/calghar/harnessport/compare/v0.5.0...HEAD
+[Unreleased]: https://github.com/calghar/harnessport/compare/v0.5.1...HEAD
+[0.5.1]: https://github.com/calghar/harnessport/compare/v0.5.0...v0.5.1
 [0.5.0]: https://github.com/calghar/harnessport/compare/v0.4.3...v0.5.0
 [0.4.3]: https://github.com/calghar/harnessport/compare/v0.4.2...v0.4.3
 [0.4.2]: https://github.com/calghar/harnessport/compare/v0.4.1...v0.4.2

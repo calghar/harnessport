@@ -1,6 +1,6 @@
 {
   "name": "harnessport",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Convert AI coding harness configs (rules, agents, skills, commands, MCP, hooks, permissions) between Claude Code, OpenCode, Cursor, Copilot, Codex CLI, and Antigravity CLI",
   "type": "module",
   "main": "dist/index.js",
@@ -22,9 +22,9 @@
     "lint:fix": "biome lint --write --unsafe src/ tests/ scripts/",
     "docs:matrix": "tsx scripts/sync-readme.ts",
     "docs:check": "tsx scripts/sync-readme.ts --check",
-    "bdd": "cucumber-js features/hook-guardrails.feature features/cursor-hook-wrapper.feature features/target-set.feature features/cursor-permission-conversion.feature features/cursor-hook-roundtrip.feature features/conversion-fidelity-repair.feature features/cursor-model-log.feature features/cursor-hook-wrapper-naming.feature features/copilot-hook-file-identity.feature features/antigravity-target.feature",
+    "bdd": "cucumber-js features/hook-guardrails.feature features/cursor-hook-wrapper.feature features/target-set.feature features/cursor-permission-conversion.feature features/cursor-hook-roundtrip.feature features/conversion-fidelity-repair.feature features/cursor-model-log.feature features/cursor-hook-wrapper-naming.feature features/copilot-hook-file-identity.feature features/antigravity-target.feature features/docs-site.feature",
     "check": "npm run typecheck && npm run lint && npm run test && npm run docs:check && npm run bdd",
-    "prepublishOnly": "npm run check && npm run build",
+    "prepublishOnly": "npm run build && npm run check",
     "prepare": "husky"
   },
   "lint-staged": {
@@ -52,7 +52,7 @@
     "type": "git",
     "url": "git+https://github.com/calghar/harnessport.git"
   },
-  "homepage": "https://github.com/calghar/harnessport#readme",
+  "homepage": "https://calghar.github.io/harnessport/",
   "bugs": {
     "url": "https://github.com/calghar/harnessport/issues"
   },

@@ -768,6 +768,7 @@ const REASON_DENY_UNVERIFIED = (tool: string): string =>
   `Cursor's \`${tool}\` matching is not verified to be no narrower than this deny, so the rule was not written`;
 const REASON_BASE_DENY = "the deny covers every command with the same first token, not only this pattern";
 const REASON_CLI_REFUSED = "the Cursor permission file already exists with different content; this rule was not written";
+const COMPACT_PREFIX_COLON = /^[^\s:]+:\S+$/;
 
 type CursorRule = { list: "allow" | "deny"; rule: string; item: FidelityItem };
 
@@ -788,19 +789,22 @@ function bashRule(pattern: string): { rule: string; exact: boolean } | undefined
       exact: true,
     };
   }
-  if (/^[^\s:]+:\S+$/.test(pattern)) {
-    const colon = pattern.indexOf(":");
-    return {
-      rule: `Shell(${pattern.slice(0, colon)}:${pattern.slice(colon + 1)})`,
-      exact: true,
-    };
-  }
+  // Cursor reads Shell(rm:*) as Bash(rm *), so the compact form has no safe token.
+  if (COMPACT_PREFIX_COLON.test(pattern)) return undefined;
   return pattern !== "" ? { rule: `Shell(${pattern})`, exact: false } : undefined;
 }
 
 /** The Cursor rule for one entry, or the item that says why none is written. */
 function mapPermission(p: PermissionEntry): CursorRule | FidelityItem | undefined {
   const name = `${p.tool}(${p.pattern})`;
+  if (p.tool.toLowerCase() === "bash" && COMPACT_PREFIX_COLON.test(p.pattern)) {
+    return permissionStatus(
+      p,
+      NO_PERMISSIONS,
+      "Cursor",
+      "cannot represent this compact prefix-colon Bash pattern without changing its meaning",
+    );
+  }
   if (p.action === "ask" && p.pattern === "*" && parseClaudeMcpTool(p.tool)) {
     return undefined; // exportHooks writes the native beforeMCPExecution guard.
   }

@@ -43,4 +43,4 @@ does not write is `dropped`, and the exit code is unchanged. See [Fidelity](../.
 
 ## What's next
 
-- [Architecture](../architecture/): where the converters live in the source.
+- [Devin hooks](../hooks-devin/).

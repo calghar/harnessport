@@ -34,7 +34,7 @@ The temporary directory differs on every run. The command exits `0`.
 ## Read the result
 
 Most conversions lose something. `verify` exits `2` only when something disappears that the report
-called `exact`, which means the report is wrong. The test suite runs the same comparison over all 30
+called `exact`, which means the report is wrong. The test suite runs the same comparison over all 42
 conversion paths.
 
 | Section | Meaning |

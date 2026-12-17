@@ -11,7 +11,7 @@ hooks and formatters.
 
 ![harnessport overview: the CLI imports a source harness into the canonical model and exports it to a target harness, reporting each item's fidelity](../../assets/diagrams/overview.png)
 
-## The six harnesses
+## The seven harnesses
 
 | Harness | Name in `--from` and `--to` |
 |---------|------------------------------|
@@ -21,6 +21,7 @@ hooks and formatters.
 | Copilot | `copilot` |
 | Codex CLI | `codex` |
 | Antigravity CLI | `antigravity` |
+| Devin CLI | `devin` |
 
 One converter serves the Antigravity CLI, App and IDE, which share the `.agents/` layout.
 

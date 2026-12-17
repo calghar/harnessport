@@ -136,7 +136,8 @@ function importMcp(rootDir: string, items: FidelityItem[]): McpServer[] {
     if (getString(cfg, "httpUrl") || getString(cfg, "type") === "sse") {
       return unsupported("Antigravity httpUrl and SSE servers have no equivalent transport in the canonical config");
     }
-    const enabled = cfg.disabled === true ? { enabled: false } : {};
+    // Absent disabled means enabled in Antigravity, so every imported server is exactly one of true/false.
+    const enabled = { enabled: cfg.disabled !== true };
     const url = getString(cfg, "serverUrl") ?? getString(cfg, "url");
     if (url) return [{ name, type: "http", url, headers: getStringRecord(cfg, "headers"), ...enabled }];
     const command = getString(cfg, "command");

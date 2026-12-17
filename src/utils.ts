@@ -1,6 +1,7 @@
 import * as YAML from "yaml";
 import * as path from "node:path";
 import * as fs from "node:fs";
+import { isDeepStrictEqual } from "node:util";
 import type {
   FidelityItem,
   HarnessConfig,
@@ -250,6 +251,14 @@ export function listMdFiles(dirPath: string): string[] {
   }
 }
 
+/** Every `.md` under a directory, recursively. */
+export function listMdFilesRecursive(dirPath: string): string[] {
+  return [
+    ...listMdFiles(dirPath),
+    ...listSubdirs(dirPath).flatMap(listMdFilesRecursive),
+  ];
+}
+
 export function listSubdirs(dirPath: string): string[] {
   try {
     return fs
@@ -289,6 +298,11 @@ export function newWriteContext(
   };
 }
 
+export interface WriteIfNotDryOptions {
+  /** Permit a caller that has already isolated the expected replacement scope. */
+  allowExpectedOverwrite?: boolean;
+}
+
 /**
  * Write a file, refusing to destroy anything already there.
  *
@@ -298,7 +312,8 @@ export function newWriteContext(
  * - absent  → write
  * - same    → no-op, still counts as written (the target state is already achieved, so a
  *             re-run of the same conversion is idempotent rather than a wall of conflicts)
- * - differs → refuse and report `blocked`, unless `force`, which backs up to `<path>.bak` first
+ * - differs → refuse and report `blocked`, unless `force` or an expected scoped overwrite;
+ *             replacements are backed up to `<path>.bak` first
  *
  * Returns whether the path should be counted as written.
  */
@@ -306,6 +321,7 @@ export function writeIfNotDry(
   filePath: string,
   content: string,
   ctx: WriteContext,
+  options: WriteIfNotDryOptions = {},
 ): boolean {
   const existing = fs.existsSync(filePath)
     ? fs.readFileSync(filePath, "utf-8")
@@ -313,7 +329,8 @@ export function writeIfNotDry(
 
   if (existing === content) return true; // already correct; do not rewrite
 
-  if (existing !== undefined && !ctx.force) {
+  const mayOverwrite = ctx.force || options.allowExpectedOverwrite === true;
+  if (existing !== undefined && !mayOverwrite) {
     ctx.items.push({
       phase: "export",
       kind: "rule",
@@ -334,6 +351,87 @@ export function writeIfNotDry(
     fs.writeFileSync(filePath, content);
   }
   return true;
+}
+
+/**
+ * Shallow-merge owned top-level keys into a JSON object file, preserving every other key.
+ * An owned value of `undefined` removes that key.
+ */
+export function writeMergedJsonObject(
+  filePath: string,
+  owned: Record<string, unknown>,
+  ctx: WriteContext,
+  kind: FidelityItem["kind"] = "rule",
+): boolean {
+  let raw: string | undefined;
+  try {
+    raw = fs.readFileSync(filePath, "utf-8");
+  } catch (err) {
+    if (!isNotFound(err)) {
+      ctx.items.push({
+        phase: "export",
+        kind,
+        name: filePath,
+        status: "blocked",
+        reason: `existing JSON could not be read: ${err instanceof Error ? err.message : String(err)}`,
+      });
+      return false;
+    }
+  }
+
+  let existing: Record<string, unknown> = {};
+  if (raw !== undefined) {
+    let parsed: unknown;
+    try {
+      parsed = JSON.parse(raw);
+    } catch {
+      parsed = undefined;
+    }
+    if (parsed === null || typeof parsed !== "object" || Array.isArray(parsed)) {
+      if (!ctx.force) {
+        ctx.items.push({
+          phase: "export",
+          kind,
+          name: filePath,
+          status: "blocked",
+          reason:
+            "existing content is not a valid JSON object; refusing to overwrite it. Re-run with --force to replace it, keeping a .bak copy",
+        });
+        return false;
+      }
+    } else {
+      existing = parsed as Record<string, unknown>;
+    }
+  }
+
+  const merged = { ...existing };
+  for (const [key, value] of Object.entries(owned)) {
+    if (value === undefined) delete merged[key];
+    else merged[key] = value;
+  }
+
+  const unrelatedUnchanged = Object.keys(existing).every((key) =>
+    Object.hasOwn(owned, key) ||
+    isDeepStrictEqual(merged[key], existing[key])
+  );
+  if (!unrelatedUnchanged) {
+    ctx.items.push({
+      phase: "export",
+      kind,
+      name: filePath,
+      status: "blocked",
+      reason: "the merged JSON changed a top-level key outside the owned set; refusing to write it",
+    });
+    return false;
+  }
+
+  if (raw !== undefined && isDeepStrictEqual(existing, merged)) return true;
+  return writeIfNotDry(
+    filePath,
+    `${JSON.stringify(merged, null, 2)}\n`,
+    ctx,
+    { allowExpectedOverwrite: true },
+  );
 }
 
 /**
@@ -548,7 +646,7 @@ export function exportRulesToFile(
  * already granted cannot widen their posture.
  *
  * `limitation` states why this target cannot hold the entry, as a clause following the target's
- * name. It defaults to the whole-harness case — two of the six targets have no permission model
+ * name. It defaults to the whole-harness case — two of the seven targets have no permission model
  * at all — but a target that has permissions and merely lacks a key for one tool must say so:
  * telling an OpenCode user it "has no project-level permission config" is false, and a fidelity
  * report that misdescribes the target undermines the one thing it exists to do.

@@ -7,6 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Added the `devin` converter for Devin CLI, covering rules, skills, commands, agents, MCP servers, permissions, hooks and formatters under `.devin/`
+- Added a canonical `devin` hook dialect and generated wrappers for Claude-dialect hooks exported to Devin CLI
+- Added project-level compatibility imports for Cursor, Windsurf, Claude, Copilot, Codex, Kiro, OpenCode and Zed configuration read by Devin
+
+### Changed
+
+- Changed conversion verification and documentation from 30 ordered harness pairs to 42 with Devin CLI
+
+### Fixed
+
+- Fixed Copilot hook export treating unsupported dialects as Copilot; unsupported dialects are now reported by name
+- Fixed Codex treating `devin`-dialect hooks as Claude-shaped; they are now dropped or blocked by name
+- Fixed Cursor treating compact Bash prefix-colon permissions such as `Bash(rm:*)` as exact; unsafe forms are now dropped or blocked
+- Fixed Antigravity MCP imports omitting the enabled state when `disabled` was absent; servers now import as `enabled: true`
+- Fixed `verify` treating any same-named skill as a surviving command; that equivalence now applies only to Devin
+
+### Security
+
+- Restricted Devin local MCP overrides so sensitive `env`, `headers` and OAuth keys are omitted and reported without values
+
 ## [0.5.1] - 2026-12-04
 
 ### Added

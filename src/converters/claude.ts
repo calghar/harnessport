@@ -26,9 +26,9 @@ import {
   readFileIfExists,
   readJsonAs,
   listMdFiles,
+  listMdFilesRecursive,
   uniqueSlugs,
   getGlobs,
-  listSubdirs,
   getString,
   getStringOrFallback,
   getStringArray,
@@ -61,14 +61,6 @@ const INSTRUCTION_FILES = [
   [".claude", "CLAUDE.md"],
   ["CLAUDE.local.md"],
 ] as const;
-
-/** Every `.md` under a directory, recursively. `.claude/rules/` supports nested folders. */
-function listMdFilesRecursive(dirPath: string): string[] {
-  return [
-    ...listMdFiles(dirPath),
-    ...listSubdirs(dirPath).flatMap(listMdFilesRecursive),
-  ];
-}
 
 /**
  * Rules scoped to file patterns via `paths:` frontmatter. This is Claude Code's equivalent of

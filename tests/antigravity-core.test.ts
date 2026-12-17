@@ -288,7 +288,7 @@ describe("Requirement: MCP servers use the Antigravity key set", () => {
     const root = tmpDir();
     write(root, ".agents/mcp_config.json", JSON.stringify({ mcpServers: { old: { url: "https://old.example/mcp" } } }));
     expect(antigravityConverter.import(root).mcpServers).toEqual([
-      { name: "old", type: "http", url: "https://old.example/mcp", headers: undefined },
+      { name: "old", type: "http", url: "https://old.example/mcp", headers: undefined, enabled: true },
     ]);
   });
 

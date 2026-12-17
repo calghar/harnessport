@@ -3,10 +3,11 @@ import { spawnSync } from "node:child_process";
 import * as fs from "node:fs";
 import * as path from "node:path";
 import { fileURLToPath } from "node:url";
-import { Given, Then, When } from "@cucumber/cucumber";
+import { Before, Given, Then, When } from "@cucumber/cucumber";
 import { roundTripLoss } from "../../src/compare.js";
 import { antigravityConverter } from "../../src/converters/antigravity.js";
 import { cursorConverter } from "../../src/converters/cursor.js";
+import { devinConverter } from "../../src/converters/devin.js";
 import type { Converter } from "../../src/converters/types.js";
 import { ALL_CONVERTERS, CONVERTERS } from "../../src/matrix.js";
 import type { HarnessConfig, Hook, PermissionEntry } from "../../src/schema.js";
@@ -15,13 +16,21 @@ import { type AgyWorld, emptyConfig, exportAgy, pick, tmpDir } from "./antigravi
 type Json = Record<string, unknown>;
 
 // `run` is also what cursor-wrapper.steps.ts reads for the shared `the wrapper exits \`N\`` step.
-interface HooksWorld extends AgyWorld {
+export interface HooksWorld extends AgyWorld {
   run: { status: number | null; stdout: string; stderr: string };
   hookEvent?: string;
   hookCommand?: string;
+  hookFailClosed?: boolean;
+  hookTimeout?: number;
   seen: Json[];
   pairs: Array<{ label: string; unaccounted: unknown[] }>;
+  /** Set by the Before hook for devin-target.feature scenarios: the shared wrapper harness drives Devin. */
+  devinWrappers?: boolean;
 }
+
+Before(function (this: HooksWorld, scenario: { pickle?: { uri?: string } }) {
+  if (scenario?.pickle?.uri?.includes("devin-target")) this.devinWrappers = true;
+});
 
 const FIXTURES = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../tests/fixtures");
 const FIXTURE_DIRS: Record<string, string> = {
@@ -31,6 +40,7 @@ const FIXTURE_DIRS: Record<string, string> = {
   copilot: "copilot-project",
   codex: "codex-project",
   antigravity: "antigravity-project",
+  devin: "devin-project",
 };
 
 const SEEN = "seen.json";
@@ -81,29 +91,56 @@ const firstGroup = (w: AgyWorld): Json => (Object.values(firstNamed(w))[0] as Js
 const handlerOf = (entry: Json): Json => (Array.isArray(entry.hooks) ? (entry.hooks as Json[])[0] : entry);
 
 /** Wrapper that the first named hook runs; hooks.json commands are relative to `.agents/`. */
-const wrapperPath = (w: AgyWorld): string =>
-  path.join(w.outDir, ".agents", String(handlerOf(firstGroup(w)).command).replace(/^node /, ""));
+const wrapperPath = (w: HooksWorld): string => {
+  if (w.devinWrappers) {
+    const dir = path.join(w.outDir, ".devin", "hooks");
+    const wrappers = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith(".mjs")) : [];
+    assert.equal(wrappers.length, 1, `devin wrappers: ${JSON.stringify(wrappers)}`);
+    return path.join(dir, wrappers[0]);
+  }
+  return path.join(w.outDir, ".agents", String(handlerOf(firstGroup(w)).command).replace(/^node /, ""));
+};
 
 // --- Wrapper runs ---
 
-const payload = (w: AgyWorld, event: string, extra: Json): Json => ({
-  conversationId: "conv-1", cwd: w.outDir, hookEventName: event, invocationNum: 0, executionNum: 0,
-  lastUserInput: "", error: "", toolCall: event === "PreToolUse" ? SHELL_CALL : null, ...extra,
-});
+const DEVIN_TOOL = { tool_name: "exec", tool_input: { command: "git push" } };
+
+const payload = (w: HooksWorld, event: string, extra: Json): Json => {
+  if (w.devinWrappers) {
+    return {
+      hook_event_name: event, session_id: "sess-1", cwd: w.outDir,
+      ...(event === "PreToolUse" ? DEVIN_TOOL : {}), ...extra,
+    };
+  }
+  return {
+    conversationId: "conv-1", cwd: w.outDir, hookEventName: event, invocationNum: 0, executionNum: 0,
+    lastUserInput: "", error: "", toolCall: event === "PreToolUse" ? SHELL_CALL : null, ...extra,
+  };
+};
 
 function execWrapper(w: HooksWorld, input: Json): void {
+  const cwd = w.devinWrappers ? w.outDir : path.join(w.outDir, ".agents");
   const r = spawnSync("node", [wrapperPath(w)], {
-    cwd: path.join(w.outDir, ".agents"), input: JSON.stringify(input), encoding: "utf-8",
+    cwd, input: JSON.stringify(input), encoding: "utf-8",
   });
   w.run = { status: r.status, stdout: r.stdout, stderr: r.stderr };
 }
 
 /** Exports the wrapper on first use, then feeds it one payload and records what the source command saw. */
-function fire(w: HooksWorld, event: string, extra: Json = {}): void {
+export function fire(w: HooksWorld, event: string, extra: Json = {}): void {
   if (w.outDir === undefined) {
     const hook: Hook = { event: w.hookEvent ?? event, command: w.hookCommand ?? `cat > ${SEEN}` };
+    if (w.hookFailClosed) hook.failClosed = true;
+    if (w.hookTimeout !== undefined) hook.timeout = w.hookTimeout;
     w.config = withConfig({ hooks: [hook] });
-    exportAgy(w);
+    if (w.devinWrappers) {
+      w.outDir = tmpDir();
+      w.items = devinConverter.export(w.outDir, w.config).items;
+      w.status = w.items.some((i) => i.status === "blocked") ? 2 : 0;
+      w.exporter = devinConverter;
+    } else {
+      exportAgy(w);
+    }
   }
   w.seen ??= [];
   const seenFile = path.join(w.outDir, SEEN);
@@ -267,7 +304,7 @@ When(
       const source = from.import(fixture(from.name));
       const dir = tmpDir();
       const result = to.export(dir, source, {});
-      return roundTripLoss(source, to.import(dir), result.items);
+      return roundTripLoss(source, to.import(dir), result.items, to.name);
     };
     this.pairs = names.flatMap((from) =>
       names.filter((to) => to !== from).map((to) => ({
@@ -313,7 +350,7 @@ Then(
 
 // A round-trip step replaces the items with the import's, so the export is repeated to read its items.
 const exportedItems = (w: HooksWorld): void => {
-  if (w.imported) w.items = antigravityConverter.export(tmpDir(), w.config).items;
+  if (w.imported) w.items = (w.exporter ?? antigravityConverter).export(tmpDir(), w.config).items;
 };
 
 Then(/^the export item has status `(\w+)`$/, function (this: HooksWorld, status: string) {

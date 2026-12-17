@@ -16,7 +16,7 @@ converts into a temporary directory and reads the result back.
   use `.github/hooks/hooks.json`.
 - Re-running a conversion is idempotent. Identical content is a no-op.
 - Most conversions lose something. `verify` fails only when the report called an item `exact` and the
-  item disappeared. The test suite runs that comparison over all 30 conversion paths.
+  item disappeared. The test suite runs that comparison over all 42 conversion paths.
 
 ## Example: Cursor to Claude Code and back
 

@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": ["read", "grep", "glob", "Exec(npm test)", "Write(src/**)"],
+    "ask": ["exec"],
+    "deny": ["Exec(rm)", "Write(.env*)", "Fetch(domain:evil.test)"]
+  },
+  "read_config_from": {
+    "claude": false
+  }
+}

@@ -36,7 +36,7 @@ A guardrail is a hook on `PreToolUse`, `PermissionRequest` or `UserPromptSubmit`
 - Any other hook the target cannot write is `dropped`, and the exit code is unchanged.
 
 Per-harness hook mappings are on the [Cursor](../../reference/hooks-cursor/),
-[Antigravity](../../reference/hooks-antigravity/) and
+[Antigravity](../../reference/hooks-antigravity/), [Devin](../../reference/hooks-devin/) and
 [Copilot and Codex](../../reference/hooks-copilot-codex/) pages.
 
 ## Checking the report

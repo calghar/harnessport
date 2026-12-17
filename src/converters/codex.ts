@@ -68,6 +68,8 @@ const CODEX_TOOL = "Bash";
 
 /** Why Codex cannot take this hook, or undefined when it can. */
 function codexHookLimitation(hook: Hook): string | undefined {
+  // Codex writes Claude-shaped JSON with no dialect field, so a devin-dialect hook would lose its dialect on re-import.
+  if (hook.dialect === "devin") return 'does not accept hooks of dialect "devin"';
   const matcher = hook.matcher ?? "";
   if (matcher !== "*" && matcher !== "") {
     const token = matcher.split("|").find((t) => t !== CODEX_TOOL);

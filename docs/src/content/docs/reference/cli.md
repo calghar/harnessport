@@ -15,7 +15,7 @@ harnessport [options] [command]
 | `-h`, `--help` | Print help for the program or a command |
 
 The harness names accepted by `--from` and `--to` are `claude`, `opencode`, `cursor`, `copilot`,
-`codex` and `antigravity`.
+`codex`, `antigravity` and `devin`.
 
 ## convert
 

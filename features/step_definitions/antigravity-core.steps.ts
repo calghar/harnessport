@@ -28,8 +28,13 @@ function writtenRule(w: AgyWorld): { data: Record<string, unknown>; content: str
 
 const readJson = (w: AgyWorld, rel: string): Record<string, unknown> => JSON.parse(readOut(w, rel));
 
-const mcpServer = (w: AgyWorld, name: string): Record<string, unknown> =>
-  (readJson(w, ".agents/mcp_config.json").mcpServers as Record<string, Record<string, unknown>>)[name];
+// Targets differ only in which mcp_config.json they write; a scenario exports exactly one.
+const MCP_CONFIG_CANDIDATES = [".devin/mcp_config.json", ".agents/mcp_config.json"];
+
+const mcpServer = (w: AgyWorld, name: string): Record<string, unknown> => {
+  const rel = MCP_CONFIG_CANDIDATES.find((candidate) => outExists(w, candidate)) ?? MCP_CONFIG_CANDIDATES[1];
+  return (readJson(w, rel).mcpServers as Record<string, Record<string, unknown>>)[name];
+};
 
 // --- Registered target ---
 

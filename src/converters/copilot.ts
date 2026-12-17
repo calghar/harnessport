@@ -292,6 +292,7 @@ function planHook(
   const refuse = (limitation: string) => ({ item: hookStatus(hook, "Copilot", limitation) });
   const guardrail = GUARDRAIL_EVENTS.has(hook.event);
 
+  if (hook.dialect === "devin") return refuse('does not accept hooks of dialect "devin"');
   if (hook.args) return refuse("hooks hold one shell string in `bash`, so exec-form `args` cannot be written");
   let matcher = hook.matcher === "*" || hook.matcher === "" ? undefined : hook.matcher;
   let lossy: string | undefined;

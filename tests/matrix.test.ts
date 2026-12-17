@@ -25,11 +25,12 @@ const FIXTURE_DIRS: Record<string, string> = {
   copilot: "copilot-project",
   codex: "codex-project",
   antigravity: "antigravity-project",
+  devin: "devin-project",
 };
 
 const NAMES = ALL_CONVERTERS.map((c) => c.name);
 
-/** Every ordered pair of distinct harnesses — the 30 real conversion paths. */
+/** Every ordered pair of distinct harnesses — the 42 real conversion paths. */
 const PAIRS: Array<[string, string]> = NAMES.flatMap((from) =>
   NAMES.filter((to) => to !== from).map((to): [string, string] => [from, to]),
 );
@@ -62,7 +63,7 @@ describe("Requirement: Every ordered pair of harnesses converts end to end", () 
     for (const name of NAMES) {
       expect(CONVERTERS[name].detect(fixtureFor(name)), name).toBe(true);
     }
-    expect(PAIRS).toHaveLength(30);
+    expect(PAIRS).toHaveLength(42);
     for (const [from, to] of PAIRS) {
       const label = `${from} -> ${to}`;
       const { source, dir, result, target } = convert(CONVERTERS[from], CONVERTERS[to]);
@@ -70,7 +71,7 @@ describe("Requirement: Every ordered pair of harnesses converts end to end", () 
       const joined = target.rules.map((r) => r.content).join("\n");
       for (const rule of source.rules) expect(joined, label).toContain(rule.content.trim().split("\n")[0]);
       for (const skill of source.skills) expect(target.skills.map((s) => s.name), label).toContain(skill.name);
-      expect(roundTripLoss(source, target, result.items).unaccounted, label).toEqual([]);
+      expect(roundTripLoss(source, target, result.items, to).unaccounted, label).toEqual([]);
       const second = CONVERTERS[to].export(dir, source, {});
       expect(blockedNames(second.items), label).toEqual(blockedNames(result.items));
     }

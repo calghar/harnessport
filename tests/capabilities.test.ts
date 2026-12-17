@@ -9,6 +9,7 @@ import { cursorConverter } from "../src/converters/cursor.js";
 import { copilotConverter } from "../src/converters/copilot.js";
 import { codexConverter } from "../src/converters/codex.js";
 import { antigravityConverter } from "../src/converters/antigravity.js";
+import { devinConverter } from "../src/converters/devin.js";
 import type { Capability, Converter } from "../src/converters/types.js";
 import { syncReadme } from "../src/matrix.js";
 import type { Feature, FidelityItem, HarnessConfig } from "../src/schema.js";
@@ -24,6 +25,7 @@ const CONVERTERS: Record<string, Converter> = {
   copilot: copilotConverter,
   codex: codexConverter,
   antigravity: antigravityConverter,
+  devin: devinConverter,
 };
 
 const FEATURES: Feature[] = [

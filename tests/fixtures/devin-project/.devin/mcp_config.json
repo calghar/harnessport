@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "files": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "."],
+      "env": { "LOG_LEVEL": "info" }
+    },
+    "docs": {
+      "url": "https://docs.example.com/mcp",
+      "transport": "http",
+      "headers": { "Authorization": "Bearer ${env:DOCS_TOKEN}" }
+    }
+  }
+}

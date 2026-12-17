@@ -14,7 +14,7 @@ export default defineConfig({
       },
       favicon: "/favicon.svg",
       description:
-        "Convert AI coding harness configurations between Claude Code, OpenCode, Cursor, Copilot, Codex CLI and Antigravity CLI.",
+        "Convert AI coding harness configurations between Claude Code, OpenCode, Cursor, Copilot, Codex CLI, Antigravity CLI and Devin CLI.",
       social: [
         {
           icon: "github",
@@ -63,6 +63,7 @@ export default defineConfig({
             { slug: "reference/hooks-cursor" },
             { slug: "reference/hooks-antigravity" },
             { slug: "reference/hooks-copilot-codex" },
+            { slug: "reference/hooks-devin" },
             { slug: "reference/architecture" },
           ],
         },

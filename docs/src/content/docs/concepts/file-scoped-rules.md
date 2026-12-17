@@ -59,6 +59,7 @@ empty.
 | Cursor | `.cursor/rules/*.mdc` (`globs:`) |
 | Copilot | `.github/instructions/*.instructions.md` (`applyTo:`) |
 | Antigravity CLI | `.agents/rules/*.md` (`trigger: glob`, `globs:`) |
+| Devin CLI | `.devin/rules/**/*.md` (`trigger: glob`, `globs:`) |
 | OpenCode | none |
 | Codex CLI | none |
 

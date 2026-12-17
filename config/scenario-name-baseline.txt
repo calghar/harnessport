@@ -1,0 +1,25 @@
+# grandfathered scenario titles exceeding length limits
+openspec/changes/add-docs-site/specs/docs-site/spec.md::Matching README and docs page pass the check
+openspec/changes/add-docs-site/specs/docs-site/spec.md::An edited docs page fails the check
+openspec/changes/add-docs-site/specs/docs-site/spec.md::A docs page without markers is an error
+openspec/changes/add-docs-site/specs/docs-site/spec.md::The README references a light and a dark logo
+openspec/changes/add-docs-site/specs/docs-site/spec.md::Every printed flag appears in the CLI reference
+openspec/changes/model-log-wrapper/specs/cursor-model-log/spec.md::Project-level export writes the wrapper and the stop entry
+openspec/changes/model-log-wrapper/specs/cursor-model-log/spec.md::User-level export uses the quoted absolute path
+openspec/changes/model-log-wrapper/specs/cursor-model-log/spec.md::Export without the flag matches the previous output
+openspec/changes/model-log-wrapper/specs/cursor-model-log/spec.md::Failure cases exit 0 with one stderr line
+openspec/changes/model-log-wrapper/specs/cursor-model-log/spec.md::Round trip drops the model log with its reason
+openspec/changes/preserve-copilot-hook-filenames/specs/copilot-hook-file-identity/spec.md::Two purpose-named files survive a Copilot round trip
+openspec/changes/preserve-copilot-hook-filenames/specs/copilot-hook-file-identity/spec.md::Entries from one source file stay grouped
+openspec/changes/preserve-copilot-hook-filenames/specs/copilot-hook-file-identity/spec.md::A legacy bare file keeps its basename
+openspec/changes/preserve-copilot-hook-filenames/specs/copilot-hook-file-identity/spec.md::A different target file is not overwritten
+openspec/changes/preserve-copilot-hook-filenames/specs/copilot-hook-file-identity/spec.md::A hook imported from Claude uses the default Copilot file
+openspec/specs/antigravity-target/spec.md::A glob rule imports with its globs
+openspec/specs/antigravity-target/spec.md::A rule without a trigger is reported
+openspec/specs/antigravity-target/spec.md::A legacy workflow imports as a command
+openspec/specs/antigravity-target/spec.md::A command and a skill with one name
+openspec/specs/antigravity-target/spec.md::A file tool matcher names both spellings
+openspec/specs/antigravity-target/spec.md::A Stop hook uses a flat list
+openspec/specs/antigravity-target/spec.md::A file tool is translated under either name
+openspec/specs/antigravity-target/spec.md::A rule that cannot be expressed is blocked
+openspec/specs/cursor-hook-wrapper-naming/spec.md::One hook maps to multiple Cursor events

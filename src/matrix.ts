@@ -14,6 +14,7 @@ import { cursorConverter } from "./converters/cursor.js";
 import { copilotConverter } from "./converters/copilot.js";
 import { codexConverter } from "./converters/codex.js";
 import { antigravityConverter } from "./converters/antigravity.js";
+import { devinConverter } from "./converters/devin.js";
 import type { Capability, Converter } from "./converters/types.js";
 import type { Feature } from "./schema.js";
 
@@ -25,6 +26,7 @@ export const ALL_CONVERTERS: Converter[] = [
   copilotConverter,
   codexConverter,
   antigravityConverter,
+  devinConverter,
 ];
 
 /** Lookup by the `--from` / `--to` name. */

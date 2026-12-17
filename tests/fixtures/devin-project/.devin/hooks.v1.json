@@ -1,0 +1,36 @@
+{
+  "PreToolUse": [
+    {
+      "matcher": "exec",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "./scripts/devin-guard.sh",
+          "timeout": 10
+        }
+      ]
+    }
+  ],
+  "PostToolUse": [
+    {
+      "matcher": "edit|write|apply_patch",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "./scripts/format-edited.sh",
+          "timeout": 15
+        }
+      ]
+    }
+  ],
+  "SessionEnd": [
+    {
+      "hooks": [
+        {
+          "type": "command",
+          "command": "./scripts/session-summary.sh"
+        }
+      ]
+    }
+  ]
+}

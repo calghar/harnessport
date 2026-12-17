@@ -1,6 +1,6 @@
 # Logo sources
 
-Retrieved 2026-12-04. Files are unmodified downloads except where the Notes column says otherwise.
+Files are unmodified downloads except where the Notes column says otherwise.
 
 | File | Owner | Source URL | Source type | Usage terms | Retrieved | Notes |
 |---|---|---|---|---|---|---|
@@ -10,5 +10,6 @@ Retrieved 2026-12-04. Files are unmodified downloads except where the Notes colu
 | github-copilot.svg | GitHub | https://raw.githubusercontent.com/primer/octicons/main/icons/copilot-24.svg | vendor repo (primer/octicons, MIT) | https://docs.github.com/en/site-policy/other-site-policies/github-logo-policy | 2026-12-04 | Monochrome, no fill attribute (renders black) |
 | codex.svg | OpenAI | https://cdn.openai.com/brand/openai-logos.zip (`SVGs/OAI_OpenAI-Blossom_Black.svg`) | vendor brand page | https://openai.com/brand/ | 2026-12-04 | OpenAI blossom. No distinct official Codex mark found; blossom used as instructed. Black only |
 | antigravity.svg | Google | https://antigravity.google/favicon.svg | vendor site asset | none located | 2026-12-04 | Full colour. Embedded `<style>` turns the circle black under `prefers-color-scheme: dark` |
+| devin.svg | Cognition | https://devin.ai/assets/brand/logos/devin/Devin_Symbol.svg | vendor brand page asset | [UNVERIFIED] no license terms located; brand page says “Ready for whatever you’re making” | 2026-12-17 | Official Devin symbol, black (`#0D0D09`) |
 | github-actions.svg | GitHub | https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/githubactions.svg | Simple Icons | https://docs.github.com/en/site-policy/other-site-policies/github-logo-policy | 2026-12-04 | [UNVERIFIED] No GitHub-owned Actions mark found; Octicons has only a generic `workflow` icon. Artwork CC0. Added `fill="#2088FF"` (Simple Icons hex for GitHub Actions) to the path |
 All product names and logos are trademarks of their respective owners, used for identification only, with no endorsement implied.

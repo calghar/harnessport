@@ -7,7 +7,7 @@
 
 ---
 
-harnessport converts AI coding harness configurations between Claude Code, OpenCode, Cursor, Copilot, Codex CLI and Antigravity CLI. It imports the source tool's files into one canonical model and exports that model to the target tool's file structure.
+harnessport converts AI coding harness configurations between Claude Code, OpenCode, Cursor, Copilot, Codex CLI, Antigravity CLI and Devin CLI. It imports the source tool's files into one canonical model and exports that model to the target tool's file structure.
 
 Every item is reported as `exact`, `lossy`, `dropped` or `blocked`. A different existing file is never overwritten, and a `deny` or `ask` permission is never written as an `allow`.
 
@@ -61,16 +61,16 @@ Generated from each converter's own declaration, and a test asserts every cell. 
 
 <!-- BEGIN:matrix -->
 
-| Feature     | Claude Code | OpenCode | Cursor | Copilot | Codex CLI  | Antigravity CLI |
-|-------------|:-----------:|:--------:|:------:|:-------:|:----------:|:---------------:|
-| Rules       | yes         | yes      | yes    | yes     | yes        | yes             |
-| Agents      | yes         | yes      | yes    | yes     | user-level | yes             |
-| Skills      | yes         | yes      | yes    | yes     | yes        | yes             |
-| Commands    | yes         | yes      | yes    | yes     | -          | yes             |
-| MCP Servers | yes         | yes      | yes    | yes     | user-level | yes             |
-| Permissions | yes         | yes      | yes    | -       | -          | yes             |
-| Hooks       | yes         | -        | yes    | yes     | yes        | yes             |
-| Formatters  | yes         | yes      | yes    | -       | -          | yes             |
+| Feature     | Claude Code | OpenCode | Cursor | Copilot | Codex CLI  | Antigravity CLI | Devin CLI |
+|-------------|:-----------:|:--------:|:------:|:-------:|:----------:|:---------------:|:---------:|
+| Rules       | yes         | yes      | yes    | yes     | yes        | yes             | yes       |
+| Agents      | yes         | yes      | yes    | yes     | user-level | yes             | yes       |
+| Skills      | yes         | yes      | yes    | yes     | yes        | yes             | yes       |
+| Commands    | yes         | yes      | yes    | yes     | -          | yes             | yes       |
+| MCP Servers | yes         | yes      | yes    | yes     | user-level | yes             | yes       |
+| Permissions | yes         | yes      | yes    | -       | -          | yes             | yes       |
+| Hooks       | yes         | -        | yes    | yes     | yes        | yes             | yes       |
+| Formatters  | yes         | yes      | yes    | -       | -          | yes             | yes       |
 
 - **yes** — imported and exported
 - **user-level** — the harness stores this outside your repository, in a file harnessport does not read or write
@@ -82,7 +82,7 @@ Generated from each converter's own declaration, and a test asserts every cell. 
 
 - [Overview](https://calghar.github.io/harnessport/overview/) and [concepts](https://calghar.github.io/harnessport/concepts/canonical-model/)
 - [CLI reference](https://calghar.github.io/harnessport/reference/cli/), [exit codes](https://calghar.github.io/harnessport/reference/exit-codes/) and [file locations](https://calghar.github.io/harnessport/reference/file-locations/)
-- Hook mappings for [Cursor](https://calghar.github.io/harnessport/reference/hooks-cursor/), [Antigravity](https://calghar.github.io/harnessport/reference/hooks-antigravity/), and [Copilot and Codex](https://calghar.github.io/harnessport/reference/hooks-copilot-codex/)
+- Hook mappings for [Cursor](https://calghar.github.io/harnessport/reference/hooks-cursor/), [Antigravity](https://calghar.github.io/harnessport/reference/hooks-antigravity/), [Copilot and Codex](https://calghar.github.io/harnessport/reference/hooks-copilot-codex/), and [Devin](https://calghar.github.io/harnessport/reference/hooks-devin/)
 - [Troubleshooting](https://calghar.github.io/harnessport/troubleshooting/)
 
 ## Contributing

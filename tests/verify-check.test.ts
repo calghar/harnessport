@@ -23,6 +23,7 @@ const FIXTURE_DIRS: Record<string, string> = {
   copilot: "copilot-project",
   codex: "codex-project",
   antigravity: "antigravity-project",
+  devin: "devin-project",
 };
 
 function tmpDir(): string {
@@ -62,7 +63,7 @@ describe("Requirement: verify separates accounted-for loss from unaccounted loss
     const source = CONVERTERS[from].import(path.join(FIXTURES, FIXTURE_DIRS[from]));
     const dir = tmpDir();
     const result = CONVERTERS[to].export(dir, source, {});
-    return roundTripLoss(source, CONVERTERS[to].import(dir), result.items);
+    return roundTripLoss(source, CONVERTERS[to].import(dir), result.items, to);
   }
 
   it("A dropped permission is accounted for", () => {

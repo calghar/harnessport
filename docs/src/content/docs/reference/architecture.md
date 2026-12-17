@@ -2,7 +2,7 @@
 title: Architecture
 description: The source files behind a conversion and the two places the safety rules are enforced.
 sidebar:
-  order: 8
+  order: 9
 ---
 
 | Path | Role |
@@ -12,7 +12,7 @@ sidebar:
 | `src/compare.ts` | Semantic diff behind `verify` and `check` |
 | `src/matrix.ts` | Converter registry + support matrix rendering |
 | `src/index.ts` | CLI entry (Commander.js) |
-| `src/converters/` | `types.ts` (converter interface: capabilities, detect, import, export) and one file per harness: `claude`, `opencode`, `cursor`, `copilot`, `codex`, `antigravity` |
+| `src/converters/` | `types.ts` (converter interface: capabilities, detect, import, export) and the harness converters: `claude`, `opencode`, `cursor`, `copilot`, `codex`, `antigravity`, plus Devin split across `devin.ts`, `devin-mcp.ts`, `devin-permissions.ts`, `devin-hooks.ts` and `devin-compat.ts` |
 | `scripts/sync-readme.ts` | Regenerates the support matrix |
 
 ## Single enforcement points

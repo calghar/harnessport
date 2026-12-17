@@ -151,6 +151,7 @@ export function roundTripLoss(
   source: HarnessConfig,
   target: HarnessConfig,
   items: FidelityItem[],
+  targetHarness?: string,
 ): RoundTripLoss {
   const before = inventory(source);
   const after = inventory(target);
@@ -161,6 +162,13 @@ export function roundTripLoss(
     ...Object.entries(before).flatMap(([kind, names]) =>
       names
         .filter((name) => !includesName(after[kind as Feature], name))
+        // Devin represents commands as skills; without that target the comparison stays strict.
+        .filter(
+          (name) =>
+            kind !== "command" ||
+            targetHarness !== "devin" ||
+            !includesName(after.skill, name),
+        )
         .map((name) => ({ kind: kind as Feature, name })),
     ),
   ].filter(

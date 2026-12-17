@@ -71,7 +71,7 @@ export interface Hook {
   failClosed?: boolean; // a failing hook blocks the action
   timeout?: number; // seconds
   args?: string[];
-  dialect?: "claude" | "copilot"; // stdin/stdout contract; absent means claude
+  dialect?: "claude" | "copilot" | "devin"; // stdin/stdout contract; absent means claude
 }
 
 export interface Formatter {

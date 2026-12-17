@@ -220,7 +220,7 @@ program
     // to inspect would be the worst defect this tool could have.
     const scratch = fs.mkdtempSync(path.join(os.tmpdir(), "harnessport-verify-"));
     const result = toConverter.export(scratch, source, {});
-    const loss = roundTripLoss(source, toConverter.import(scratch), result.items);
+    const loss = roundTripLoss(source, toConverter.import(scratch), result.items, opts.to);
 
     if (opts.json) {
       console.log(JSON.stringify({ from: opts.from, to: opts.to, ...loss }, null, 2));

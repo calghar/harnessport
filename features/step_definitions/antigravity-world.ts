@@ -2,6 +2,7 @@ import * as fs from "node:fs";
 import * as os from "node:os";
 import * as path from "node:path";
 import { antigravityConverter } from "../../src/converters/antigravity.js";
+import type { Converter } from "../../src/converters/types.js";
 import type { FidelityItem, HarnessConfig } from "../../src/schema.js";
 
 /** Shared by antigravity-shared, -core and -hooks step files; every field is optional until a step sets it. */
@@ -19,6 +20,8 @@ export interface AgyWorld {
   selected?: FidelityItem;
   /** Exit code the CLI would return for the last export (2 when any item is blocked). */
   status: number | null;
+  /** Converter the last export ran through, so target-shared Thens re-export through the same one. */
+  exporter?: Converter;
   // Set by target-set.steps.ts for CLI scenarios.
   src?: string;
   out: string;
@@ -46,6 +49,7 @@ export function exportAgy(w: AgyWorld): void {
   w.outDir = tmpDir();
   w.items = antigravityConverter.export(w.outDir, w.config ?? emptyConfig()).items;
   w.status = w.items.some((i) => i.status === "blocked") ? 2 : 0;
+  w.exporter = antigravityConverter;
 }
 
 export function importAgy(w: AgyWorld, from: string): void {
